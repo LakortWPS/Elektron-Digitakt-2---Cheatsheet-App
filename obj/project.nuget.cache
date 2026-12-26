@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "DKK62lMUers=",
+  "success": true,
+  "projectFilePath": "C:\\GIThubProjects\\digitakt_ii_windows_prototype\\DigitaktIICompanion.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lakort\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
+    "C:\\Users\\lakort\\.nuget\\packages\\json.more.net\\2.1.1\\json.more.net.2.1.1.nupkg.sha512",
+    "C:\\Users\\lakort\\.nuget\\packages\\jsonpointer.net\\5.3.1\\jsonpointer.net.5.3.1.nupkg.sha512",
+    "C:\\Users\\lakort\\.nuget\\packages\\jsonschema.net\\7.3.4\\jsonschema.net.7.3.4.nupkg.sha512",
+    "C:\\Users\\lakort\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.34\\microsoft.netcore.app.runtime.win-x64.8.0.34.nupkg.sha512",
+    "C:\\Users\\lakort\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.34\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.34.nupkg.sha512",
+    "C:\\Users\\lakort\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.34\\microsoft.aspnetcore.app.runtime.win-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}

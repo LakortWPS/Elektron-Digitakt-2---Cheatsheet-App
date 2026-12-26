@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/digitakt-ii-companion.schema.json",
+  "title": "Digitakt II Companion Knowledge Database",
+  "type": "object",
+  "required": [
+    "database_id",
+    "database_version",
+    "language",
+    "description",
+    "sources",
+    "status_definitions",
+    "coverage",
+    "items",
+    "task_goals"
+  ],
+  "properties": {
+    "database_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "database_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "const": "de"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "filename",
+          "type",
+          "version",
+          "page_count"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "filename": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "official_manual",
+              "third_party_cheatsheet"
+            ]
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "page_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "author_credit": {
+            "type": "string"
+          },
+          "page_convention": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "status_definitions": {
+      "type": "object",
+      "required": [
+        "verified",
+        "partial",
+        "not-found"
+      ],
+      "properties": {
+        "verified": {
+          "type": "string",
+          "minLength": 1
+        },
+        "partial": {
+          "type": "string",
+          "minLength": 1
+        },
+        "not-found": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "cheatsheet_items_extracted",
+        "by_status",
+        "note"
+      ],
+      "properties": {
+        "cheatsheet_items_extracted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "by_status": {
+          "type": "object",
+          "required": [
+            "verified",
+            "partial",
+            "not-found"
+          ],
+          "properties": {
+            "verified": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "partial": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "not-found": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "category",
+          "item_type",
+          "claim",
+          "action",
+          "steps",
+          "cheatsheet_version",
+          "cheatsheet_page",
+          "manual_cross_reference",
+          "aliases",
+          "english_terms",
+          "task_goals",
+          "controls",
+          "expected_outcome",
+          "why_it_works",
+          "guidance_scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "item_type": {
+            "type": "string",
+            "enum": [
+              "shortcut",
+              "tip",
+              "copy_workflow",
+              "legend"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "cheatsheet_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cheatsheet_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "manual_cross_reference": {
+            "type": "object",
+            "required": [
+              "manual_version",
+              "status",
+              "printed_pages",
+              "section",
+              "uncertainty"
+            ],
+            "properties": {
+              "manual_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "verified",
+                  "partial",
+                  "not-found"
+                ]
+              },
+              "printed_pages": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "section": {
+                "type": "string"
+              },
+              "uncertainty": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "english_terms": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "task_goals": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "controls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "expected_outcome": {
+            "type": "string",
+            "minLength": 1
+          },
+          "why_it_works": {
+            "type": "string",
+            "minLength": 1
+          },
+          "guidance_scope": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "task_goals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "aliases",
+          "item_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "item_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "glossary": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "term",
+          "definition",
+          "related_item_ids",
+          "source"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "term": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "related_item_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

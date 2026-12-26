@@ -1,0 +1,168 @@
+<Window x:Class="DigitaktIICompanion.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Digitakt II Companion" Height="740" Width="1180" MinHeight="620" MinWidth="900"
+ Background="#101722" Foreground="#EAF0F5" WindowStartupLocation="CenterScreen"
+ FontFamily="Segoe UI" UseLayoutRounding="True" SnapsToDevicePixels="True">
+ <Window.Resources>
+  <SolidColorBrush x:Key="Canvas" Color="#101722"/>
+  <SolidColorBrush x:Key="Panel" Color="#192331"/>
+  <SolidColorBrush x:Key="PanelRaised" Color="#202C3B"/>
+  <SolidColorBrush x:Key="Line" Color="#334254"/>
+  <SolidColorBrush x:Key="TextMain" Color="#F2F5F8"/>
+  <SolidColorBrush x:Key="TextMuted" Color="#9AAABC"/>
+  <SolidColorBrush x:Key="Teal" Color="#25C2B4"/>
+  <SolidColorBrush x:Key="Orange" Color="#FF9C43"/>
+  <Style TargetType="TextBox">
+   <Setter Property="Foreground" Value="#F2F5F8"/><Setter Property="Background" Value="#111A26"/>
+   <Setter Property="BorderBrush" Value="#3A4A5D"/><Setter Property="BorderThickness" Value="1"/>
+   <Setter Property="Padding" Value="12,8"/><Setter Property="CaretBrush" Value="#25C2B4"/>
+   <Setter Property="SelectionBrush" Value="#287D78"/><Setter Property="SelectionOpacity" Value="0.85"/><Setter Property="VerticalContentAlignment" Value="Center"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TextBox"><Border x:Name="FieldBorder" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="8"><ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}" VerticalAlignment="Center" Foreground="{TemplateBinding Foreground}" IsTabStop="False"/></Border><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="FieldBorder" Property="BorderBrush" Value="#587185"/></Trigger><Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="FieldBorder" Property="BorderBrush" Value="#25C2B4"/><Setter TargetName="FieldBorder" Property="Background" Value="#111A26"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter Property="Foreground" Value="#A9B6C4"/><Setter TargetName="FieldBorder" Property="Background" Value="#18222F"/><Setter TargetName="FieldBorder" Property="BorderBrush" Value="#334254"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="ComboBox">
+   <Setter Property="Foreground" Value="#F2F5F8"/><Setter Property="Background" Value="#202C3B"/>
+   <Setter Property="BorderBrush" Value="#3A4A5D"/><Setter Property="BorderThickness" Value="1"/>
+   <Setter Property="Padding" Value="9,5"/><Setter Property="FontSize" Value="12"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBox">
+    <Grid SnapsToDevicePixels="True">
+     <Border x:Name="ComboBorder" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="8"/>
+     <Grid Margin="{TemplateBinding BorderThickness}">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="28"/></Grid.ColumnDefinitions>
+      <ToggleButton Grid.ColumnSpan="2" Style="{x:Null}" Focusable="False" IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" ClickMode="Press" Background="Transparent" BorderThickness="0"><ToggleButton.Template><ControlTemplate TargetType="ToggleButton"><Border Background="{TemplateBinding Background}" BorderThickness="0"/></ControlTemplate></ToggleButton.Template></ToggleButton>
+      <ContentPresenter Grid.Column="0" Margin="{TemplateBinding Padding}" IsHitTestVisible="False" VerticalAlignment="Center" Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" ContentStringFormat="{TemplateBinding SelectionBoxItemStringFormat}"/>
+      <TextBlock Grid.Column="1" Text="⌄" FontSize="15" Foreground="#9AAABC" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False"/>
+     </Grid>
+     <Popup x:Name="PART_Popup" Placement="Bottom" IsOpen="{TemplateBinding IsDropDownOpen}" AllowsTransparency="True" Focusable="False" PopupAnimation="Fade">
+      <Border Background="#202C3B" BorderBrush="#3A4A5D" BorderThickness="1" CornerRadius="8" Padding="3" MinWidth="{Binding ActualWidth, RelativeSource={RelativeSource TemplatedParent}}" SnapsToDevicePixels="True">
+       <ScrollViewer MaxHeight="280" Background="Transparent" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto" SnapsToDevicePixels="True"><ItemsPresenter KeyboardNavigation.DirectionalNavigation="Contained"/></ScrollViewer>
+      </Border>
+     </Popup>
+    </Grid>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="ComboBorder" Property="BorderBrush" Value="#587185"/></Trigger>
+     <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="ComboBorder" Property="BorderBrush" Value="#25C2B4"/></Trigger>
+     <Trigger Property="IsDropDownOpen" Value="True"><Setter TargetName="ComboBorder" Property="BorderBrush" Value="#25C2B4"/><Setter TargetName="ComboBorder" Property="Background" Value="#263747"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="ComboBorder" Property="Opacity" Value="0.7"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="ComboBoxItem">
+   <Setter Property="Foreground" Value="#EAF0F5"/><Setter Property="Background" Value="#202C3B"/>
+   <Setter Property="Padding" Value="8,6"/><Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBoxItem"><Border x:Name="ItemBorder" Background="{TemplateBinding Background}" CornerRadius="5" Padding="{TemplateBinding Padding}" SnapsToDevicePixels="True"><ContentPresenter VerticalAlignment="Center" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" RecognizesAccessKey="True"/></Border><ControlTemplate.Triggers><Trigger Property="IsHighlighted" Value="True"><Setter TargetName="ItemBorder" Property="Background" Value="#314356"/><Setter Property="Foreground" Value="#FFFFFF"/></Trigger><Trigger Property="IsSelected" Value="True"><Setter TargetName="ItemBorder" Property="Background" Value="#276B70"/><Setter Property="Foreground" Value="#FFFFFF"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter Property="Foreground" Value="#A9B6C4"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="Thumb">
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Thumb"><Border x:Name="ThumbBorder" Background="#687D92" CornerRadius="5" Margin="1"/><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="ThumbBorder" Property="Background" Value="#8A9BAC"/></Trigger><Trigger Property="IsDragging" Value="True"><Setter TargetName="ThumbBorder" Property="Background" Value="#25C2B4"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+   <Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Opacity" Value="1"/></Trigger><Trigger Property="IsDragging" Value="True"><Setter Property="Opacity" Value="1"/></Trigger></Style.Triggers>
+  </Style>
+  <Style TargetType="ScrollBar">
+   <Setter Property="Background" Value="Transparent"/><Setter Property="Foreground" Value="#526579"/><Setter Property="Width" Value="10"/><Setter Property="Height" Value="10"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ScrollBar"><Grid x:Name="Root" Background="Transparent" SnapsToDevicePixels="True"><Track x:Name="PART_Track" Orientation="{TemplateBinding Orientation}" Minimum="{TemplateBinding Minimum}" Maximum="{TemplateBinding Maximum}" ViewportSize="{TemplateBinding ViewportSize}" Value="{Binding Value, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}"><Track.DecreaseRepeatButton><RepeatButton x:Name="PageBackward" Command="{x:Static ScrollBar.PageUpCommand}" CommandTarget="{Binding RelativeSource={RelativeSource AncestorType={x:Type ScrollBar}}}" Opacity="0" Focusable="False" Style="{x:Null}" Background="Transparent" BorderThickness="0"/></Track.DecreaseRepeatButton><Track.Thumb><Thumb/></Track.Thumb><Track.IncreaseRepeatButton><RepeatButton x:Name="PageForward" Command="{x:Static ScrollBar.PageDownCommand}" CommandTarget="{Binding RelativeSource={RelativeSource AncestorType={x:Type ScrollBar}}}" Opacity="0" Focusable="False" Style="{x:Null}" Background="Transparent" BorderThickness="0"/></Track.IncreaseRepeatButton></Track></Grid><ControlTemplate.Triggers><Trigger Property="Orientation" Value="Horizontal"><Setter Property="Width" Value="Auto"/><Setter Property="Height" Value="10"/><Setter TargetName="PART_Track" Property="IsDirectionReversed" Value="False"/><Setter TargetName="PageBackward" Property="Command" Value="{x:Static ScrollBar.PageLeftCommand}"/><Setter TargetName="PageForward" Property="Command" Value="{x:Static ScrollBar.PageRightCommand}"/></Trigger><Trigger Property="Orientation" Value="Vertical"><Setter Property="Width" Value="10"/><Setter Property="Height" Value="Auto"/><Setter TargetName="PART_Track" Property="IsDirectionReversed" Value="True"/><Setter TargetName="PageBackward" Property="Command" Value="{x:Static ScrollBar.PageUpCommand}"/><Setter TargetName="PageForward" Property="Command" Value="{x:Static ScrollBar.PageDownCommand}"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="CheckBox">
+   <Setter Property="Foreground" Value="#CFD8E2"/><Setter Property="FontSize" Value="12"/><Setter Property="Cursor" Value="Hand"/>
+  </Style>
+  <Style TargetType="ToggleButton">
+   <Setter Property="Foreground" Value="#C4D0DC"/><Setter Property="Background" Value="#202C3B"/>
+   <Setter Property="BorderBrush" Value="#3A4A5D"/><Setter Property="BorderThickness" Value="1"/>
+   <Setter Property="Padding" Value="12,7"/><Setter Property="FontSize" Value="12"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ToggleButton"><Border x:Name="ToggleBorder" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="8" Padding="{TemplateBinding Padding}"><ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" RecognizesAccessKey="True"/></Border><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="ToggleBorder" Property="BorderBrush" Value="#587185"/></Trigger><Trigger Property="IsChecked" Value="True"><Setter TargetName="ToggleBorder" Property="Background" Value="#25C2B4"/><Setter TargetName="ToggleBorder" Property="BorderBrush" Value="#25C2B4"/><Setter Property="Foreground" Value="#102027"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter TargetName="ToggleBorder" Property="Opacity" Value="0.45"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="Button">
+   <Setter Property="Foreground" Value="#24170C"/><Setter Property="Background" Value="#FF9C43"/>
+   <Setter Property="BorderBrush" Value="#FF9C43"/><Setter Property="BorderThickness" Value="1"/>
+   <Setter Property="Padding" Value="13,7"/><Setter Property="FontSize" Value="12"/><Setter Property="FontWeight" Value="Bold"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button"><Border x:Name="ButtonBorder" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="8" Padding="{TemplateBinding Padding}"><ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" RecognizesAccessKey="True"/></Border><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="ButtonBorder" Property="Background" Value="#FFB46D"/><Setter TargetName="ButtonBorder" Property="BorderBrush" Value="#FFB46D"/></Trigger><Trigger Property="IsPressed" Value="True"><Setter TargetName="ButtonBorder" Property="Opacity" Value="0.82"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter TargetName="ButtonBorder" Property="Opacity" Value="0.45"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="FavoriteActionButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Foreground" Value="#BFEDE8"/><Setter Property="Background" Value="#1B353D"/><Setter Property="BorderBrush" Value="#2A5961"/>
+   <Setter Property="Padding" Value="9,5"/><Setter Property="MinWidth" Value="94"/><Setter Property="HorizontalAlignment" Value="Right"/>
+   <Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#254750"/><Setter Property="BorderBrush" Value="#25C2B4"/><Setter Property="Foreground" Value="#E6FFFB"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.45"/></Trigger></Style.Triggers>
+  </Style>
+  <Style TargetType="ListBoxItem">
+   <Setter Property="Padding" Value="0"/><Setter Property="Margin" Value="0,0,0,6"/>
+   <Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="Background" Value="Transparent"/>
+   <Setter Property="BorderThickness" Value="0"/><Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+   <Style.Triggers><Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="#263B4B"/></Trigger><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#202F40"/></Trigger></Style.Triggers>
+  </Style>
+ </Window.Resources>
+ <Grid>
+  <Grid.RowDefinitions><RowDefinition Height="5"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <Border Grid.Row="0" Background="#25C2B4"/>
+  <Grid Grid.Row="1" Margin="22,16,22,15">
+   <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+   <StackPanel VerticalAlignment="Center">
+    <TextBlock Text="DIGITAKT II  /  FIELD GUIDE" FontSize="10" FontWeight="Bold" Foreground="#25C2B4"/>
+    <TextBlock Text="Companion" FontSize="25" FontWeight="Bold" Foreground="#F2F5F8" Margin="0,2,0,0"/>
+    <TextBlock Text="Offline-Referenz · Suche, Workflows &amp; Quellenstatus" FontSize="12" Foreground="#9AAABC" Margin="0,1,0,0"/>
+   </StackPanel>
+   <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+    <Border Background="#1B353D" BorderBrush="#2A5961" BorderThickness="1" CornerRadius="8" Padding="10,7" Margin="0,0,8,0"><StackPanel Orientation="Horizontal"><Ellipse Width="6" Height="6" Fill="#25C2B4" Margin="0,0,7,0" VerticalAlignment="Center"/><TextBlock Text="OFFLINE DATABASE" FontSize="9" FontWeight="Bold" Foreground="#8FE4DA" VerticalAlignment="Center"/></StackPanel></Border>
+    <Border Background="#202C3B" BorderBrush="#344458" BorderThickness="1" CornerRadius="8" Padding="9,7" Margin="0,0,7,0"><TextBlock Text="CHEATSHEET 1.15p" FontSize="9" FontWeight="Bold" Foreground="#D5DEE8"/></Border>
+    <Border Background="#202C3B" BorderBrush="#344458" BorderThickness="1" CornerRadius="8" Padding="9,7"><TextBlock Text="MANUAL OS 1.17" FontSize="9" FontWeight="Bold" Foreground="#D5DEE8"/></Border>
+   </StackPanel>
+  </Grid>
+  <Border Grid.Row="2" Background="#17212D" BorderBrush="#2B3949" BorderThickness="0,1,0,1" Padding="22,12" Margin="0,0,0,14">
+   <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <StackPanel Grid.Column="0" Margin="0,0,12,0">
+     <TextBlock Text="SUCHEN" FontSize="9" FontWeight="Bold" Foreground="#91A2B4" Margin="2,0,0,5"/>
+     <TextBox x:Name="SearchBox" Height="37" FontSize="13" ToolTip="Suche in Namen, Tasten/Kürzeln, Schritten und Quellen; mehrere Begriffe werden kombiniert" TextChanged="SearchBox_TextChanged"/>
+    </StackPanel>
+    <StackPanel Grid.Column="1" VerticalAlignment="Bottom" Orientation="Horizontal" Margin="0,0,15,1">
+     <CheckBox x:Name="FavoritesOnlyBox" Content="Nur Favoriten" VerticalAlignment="Center" Margin="0,0,15,0" Checked="Filter_Changed" Unchecked="Filter_Changed"/>
+     <ToggleButton x:Name="StudioModeButton" Content="Studio-Modus" VerticalAlignment="Center" Checked="Filter_Changed" Unchecked="Filter_Changed"/>
+    </StackPanel>
+    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Bottom">
+     <StackPanel Margin="0,0,10,0"><TextBlock Text="KATEGORIE" FontSize="9" FontWeight="Bold" Foreground="#91A2B4" Margin="1,0,0,4"/><ComboBox x:Name="CategoryFilter" Width="180" Height="35" SelectionChanged="Filter_Changed"/></StackPanel>
+     <StackPanel><TextBlock Text="QUELLENSTATUS" FontSize="9" FontWeight="Bold" Foreground="#91A2B4" Margin="1,0,0,4"/><ComboBox x:Name="StatusFilter" Width="145" Height="35" SelectionChanged="Filter_Changed"/></StackPanel>
+    </StackPanel>
+   </Grid>
+  </Border>
+  <Border Grid.Row="3" Background="#17212D" BorderBrush="#2B3949" BorderThickness="0,0,0,1" Padding="20,8" Margin="0,0,0,10">
+   <WrapPanel VerticalAlignment="Center">
+    <TextBlock Text="ZIEL" VerticalAlignment="Center" FontSize="9" FontWeight="Bold" Foreground="#91A2B4" Margin="0,0,7,0"/><ComboBox x:Name="GoalFilter" Width="190" Height="31" Margin="0,0,10,0" SelectionChanged="Filter_Changed"/>
+    <TextBlock Text="SAMMLUNG" VerticalAlignment="Center" FontSize="9" FontWeight="Bold" Foreground="#91A2B4" Margin="0,0,7,0"/><ComboBox x:Name="CollectionFilter" Width="145" Height="31" Margin="0,0,5,0" SelectionChanged="CollectionFilter_Changed"/>
+    <Button Content="＋ Liste" Click="CreateCollection_Click" Padding="8,5" Margin="0,0,4,0"/><Button Content="Umbenennen" Click="RenameCollection_Click" Padding="8,5" Margin="0,0,4,0"/><Button Content="Löschen" Click="DeleteCollection_Click" Padding="8,5" Margin="0,0,10,0"/>
+    <Button x:Name="AddToCollectionButton" Content="＋ aktuelle Karte" Click="AddToCollection_Click" Padding="8,5" Margin="0,0,10,0"/>
+    <TextBlock Text="VERLAUF" VerticalAlignment="Center" FontSize="9" FontWeight="Bold" Foreground="#91A2B4" Margin="0,0,7,0"/><ComboBox x:Name="HistoryFilter" Width="150" Height="31" Margin="0,0,5,0" SelectionChanged="HistoryFilter_Changed"/><Button Content="Verlauf leeren" Click="ClearHistory_Click" Padding="8,5" Margin="0,0,10,0"/>
+    <TextBlock Text="GLOSSAR" VerticalAlignment="Center" FontSize="9" FontWeight="Bold" Foreground="#91A2B4" Margin="0,0,7,0"/><ComboBox x:Name="GlossaryFilter" Width="155" Height="31" SelectionChanged="GlossaryFilter_Changed"/>
+   </WrapPanel>
+  </Border>
+  <Grid Grid.Row="4" Margin="22,0,22,0">
+   <Grid.ColumnDefinitions><ColumnDefinition Width="350"/><ColumnDefinition Width="14"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+   <Border Grid.Column="0" Background="#192331" CornerRadius="8" BorderBrush="#334254" BorderThickness="1" Padding="11">
+    <DockPanel>
+     <StackPanel DockPanel.Dock="Top" Margin="3,1,3,10">
+      <DockPanel><TextBlock Text="Einträge" FontSize="17" FontWeight="Bold" Foreground="#F2F5F8"/><TextBlock x:Name="CountText" DockPanel.Dock="Right" Foreground="#91A2B4" FontSize="11" VerticalAlignment="Center"/></DockPanel>
+      <TextBlock x:Name="ModeHint" Text="Alle Eintragstypen" FontSize="10" Foreground="#91A2B4" Margin="0,3,0,0" TextWrapping="Wrap"/>
+     </StackPanel>
+     <ListBox x:Name="ItemsList" BorderThickness="0" Background="Transparent" SelectionChanged="ItemsList_SelectionChanged" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto">
+      <ListBox.ItemTemplate><DataTemplate><Border Padding="10,8" CornerRadius="8" Background="{Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=Background}" BorderBrush="#2B3949" BorderThickness="1"><StackPanel>
+       <DockPanel><TextBlock Text="{Binding TypeLabel}" FontSize="9" FontWeight="Bold" Foreground="#25C2B4"/><TextBlock Text="{Binding StatusLabel}" DockPanel.Dock="Right" FontSize="8" FontWeight="Bold" Foreground="#9AAABC"/></DockPanel>
+       <TextBlock Text="{Binding Title}" FontSize="12" FontWeight="SemiBold" Foreground="#EDF2F7" TextWrapping="Wrap" Margin="0,4,0,2"/>
+       <TextBlock Text="{Binding Summary}" FontSize="10" Foreground="#9AAABC" TextTrimming="CharacterEllipsis"/>
+      </StackPanel></Border></DataTemplate></ListBox.ItemTemplate>
+     </ListBox>
+    </DockPanel>
+   </Border>
+   <Border Grid.Column="2" Background="#192331" CornerRadius="8" BorderBrush="#334254" BorderThickness="1" Padding="21,18">
+    <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel>
+     <DockPanel><TextBlock x:Name="DetailType" FontSize="9" FontWeight="Bold" Foreground="#25C2B4" VerticalAlignment="Center"/><StackPanel DockPanel.Dock="Right" Orientation="Horizontal"><Button x:Name="FavoriteButton" Style="{StaticResource FavoriteActionButton}" Content="☆ Favorit" Click="FavoriteButton_Click" Margin="0,0,6,0" ToolTip="Favorit an/aus"/><Button x:Name="CollectionItemButton" Content="＋ Liste" Click="AddToCollection_Click"/></StackPanel></DockPanel>
+     <TextBlock x:Name="DetailTitle" FontSize="23" FontWeight="Bold" Foreground="#F2F5F8" TextWrapping="Wrap" Margin="0,9,0,4"/>
+     <TextBlock x:Name="DetailMeta" FontSize="11" Foreground="#9AAABC" TextWrapping="Wrap" Margin="0,0,0,15"/>
+     <Border Background="#202C3B" BorderBrush="#344458" BorderThickness="1" CornerRadius="8" Padding="14" Margin="0,0,0,15"><StackPanel><TextBlock Text="TASTENFOLGE / KURZAUSSAGE" FontSize="9" FontWeight="Bold" Foreground="#A9B7C6"/><TextBlock x:Name="DetailClaim" FontSize="19" FontWeight="SemiBold" Foreground="#F2F5F8" TextWrapping="Wrap" Margin="0,7,0,0"/></StackPanel></Border>
+     <TextBlock Text="Aktion" FontSize="12" FontWeight="Bold" Foreground="#F2F5F8"/><TextBlock x:Name="DetailAction" FontSize="13" Foreground="#CDD6E0" TextWrapping="Wrap" Margin="0,4,0,14"/>
+     <TextBlock Text="Schritte" FontSize="12" FontWeight="Bold" Foreground="#F2F5F8"/><ItemsControl x:Name="StepsList" Margin="0,6,0,14"><ItemsControl.ItemTemplate><DataTemplate><DockPanel Margin="0,0,0,7"><Border Background="#193A40" BorderBrush="#28555A" BorderThickness="1" Width="22" Height="22" CornerRadius="11" Margin="0,0,9,0"><TextBlock Text="›" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#48D3C4" FontWeight="Bold"/></Border><TextBlock Text="{Binding}" FontSize="12" TextWrapping="Wrap" Foreground="#CDD6E0" VerticalAlignment="Center"/></DockPanel></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+     <Border Background="#202C3B" BorderBrush="#344458" BorderThickness="1" CornerRadius="8" Padding="13" Margin="0,0,0,12"><StackPanel><TextBlock Text="BEDIENELEMENTE" FontSize="9" FontWeight="Bold" Foreground="#A9B7C6"/><ItemsControl x:Name="ControlsList" Margin="0,4,0,8"><ItemsControl.ItemTemplate><DataTemplate><TextBlock Text="•  {Binding}" FontSize="11" Foreground="#D0D9E3" TextWrapping="Wrap" Margin="0,2"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl><TextBlock Text="ERWARTETES ERGEBNIS" FontSize="9" FontWeight="Bold" Foreground="#A9B7C6"/><TextBlock x:Name="ExpectedOutcomeText" FontSize="11" Foreground="#D0D9E3" TextWrapping="Wrap" Margin="0,4,0,9"/><TextBlock Text="WARUM DAS FUNKTIONIERT · PRAKTISCHE ORIENTIERUNG" FontSize="9" FontWeight="Bold" Foreground="#A9B7C6"/><TextBlock x:Name="WhyText" FontSize="11" Foreground="#D0D9E3" TextWrapping="Wrap" Margin="0,4,0,0"/></StackPanel></Border><Border Background="#202C3B" BorderBrush="#344458" BorderThickness="1" CornerRadius="8" Padding="13"><StackPanel><DockPanel><TextBlock Text="QUELLENSTATUS" FontSize="9" FontWeight="Bold" Foreground="#A9B7C6"/><TextBlock x:Name="DetailStatus" DockPanel.Dock="Right" FontSize="10" FontWeight="Bold" Foreground="#FFB46D"/></DockPanel><TextBlock x:Name="DetailReference" FontSize="11" Foreground="#D0D9E3" TextWrapping="Wrap" Margin="0,7,0,0"/><TextBlock x:Name="ManualPagesLinks" FontSize="11" Foreground="#25C2B4" TextWrapping="Wrap" Margin="0,5,0,0"/><TextBlock x:Name="DetailUncertainty" FontSize="10" Foreground="#C1AC8F" TextWrapping="Wrap" Margin="0,7,0,0"/></StackPanel></Border>
+     <TextBlock x:Name="GlossaryDefinitionText" FontSize="11" Foreground="#9FE2D9" TextWrapping="Wrap" Margin="0,8,0,0"/><ItemsControl x:Name="RelatedGlossary" Margin="0,10,0,0"><ItemsControl.ItemTemplate><DataTemplate><Button Content="{Binding Term}" Tag="{Binding}" Click="GlossaryLink_Click" HorizontalAlignment="Left" Padding="7,4" Margin="0,2"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl><TextBlock Text="Hinweis: ‚Nicht gefunden‘ bedeutet nicht widerlegt. Quellenstatus bezieht sich auf die geprüften Manualstellen." FontSize="10" Foreground="#8494A6" TextWrapping="Wrap" Margin="0,10,0,0"/>
+    </StackPanel></ScrollViewer>
+   </Border>
+  </Grid>
+  <DockPanel Grid.Row="5" Margin="23,9,23,10">
+   <TextBlock Text="Lokale JSON-Datenbank · Kein Netzwerk · Favoriten bleiben auf diesem Gerät" FontSize="9" Foreground="#8392A3"/>
+   <TextBlock DockPanel.Dock="Right" Text="DIGITAKT II  •  OFFLINE REFERENCE" FontSize="8" FontWeight="Bold" Foreground="#5F7286"/>
+  </DockPanel>
+ </Grid>
+</Window>

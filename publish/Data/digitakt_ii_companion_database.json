@@ -1,0 +1,4437 @@
+{
+  "database_id": "digitakt-ii-companion-reference",
+  "database_version": "1.1.0",
+  "language": "de",
+  "description": "Strukturierte Erfassung der Workflows, Shortcuts und Tipps aus dem Digitakt II Cheatsheet v1.15p mit Gegenprüfung am offiziellen User Manual OS 1.17. Status beschreibt den Beleg im Manual, nicht die praktische Funktionalität. Erweitert um Zielsuche, Alias-/Englischbegriffe, Verlauf, Glossar und lokal verwaltete Favoritensammlungen. Praktische Erklärungen sind von Herstellerangaben getrennt; Hardware-Schritte verweisen auf Quellenstatus und Seiten.",
+  "sources": [
+    {
+      "source_id": "manual_os117",
+      "filename": "Digitakt-2-User-Manual_ENG_OS1.17_260930.pdf",
+      "type": "official_manual",
+      "version": "OS 1.17",
+      "page_count": 118,
+      "page_convention": "gedruckte Handbuchseiten; PDF-Seitenzählung kann wegen Vorspann abweichen"
+    },
+    {
+      "source_id": "cheatsheet_v115p",
+      "filename": "dm_cheatsheet_digitakt2_v1.15p.pdf",
+      "type": "third_party_cheatsheet",
+      "version": "1.15p",
+      "author_credit": "Dave Mech / Actitect",
+      "page_count": 2
+    }
+  ],
+  "status_definitions": {
+    "verified": "Aussage/Tastenkürzel ist im offiziellen Handbuch in der genannten Form oder klaren Entsprechung belegt.",
+    "partial": "Nur Teilinhalt oder konzeptionelle Grundlage ist belegt; wesentliche Schritte/Details bleiben Cheatsheet-spezifisch.",
+    "not-found": "In den geprüften Handbuchstellen nicht nachweisbar; dies ist kein Gegenbeweis für die Funktion."
+  },
+  "coverage": {
+    "cheatsheet_items_extracted": 92,
+    "by_status": {
+      "verified": 58,
+      "partial": 30,
+      "not-found": 4
+    },
+    "note": "Inventar der klar abgegrenzten Cheatsheet-Workflows, Kurzbefehle, Tipps und Legendenpunkte (2 PDF-Seiten); bei zusammengesetzten Hinweisen auf atomare Einträge aufgeteilt. Status ausschließlich bezogen auf die zitierten Manualstellen; abweichende Tastenkombinationen bleiben als Teilverifikation markiert."
+  },
+  "items": [
+    {
+      "id": "mode-grid",
+      "title": "Grid-Aufnahmemodus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "REC",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          42
+        ],
+        "section": "10.2.2 GRID RECORDING MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "REC",
+      "steps": [
+        "Tastenschritt 1: REC."
+      ],
+      "english_terms": [
+        "grid recording",
+        "grid record mode",
+        "step sequencer edit",
+        "Aufnahmemodus",
+        "Rasteraufnahme"
+      ],
+      "task_goals": [
+        "record_steps"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Grid-Aufnahmemodus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "REC"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "grid recording",
+        "grid record mode",
+        "step sequencer edit",
+        "Aufnahmemodus",
+        "Rasteraufnahme",
+        "Grid-Aufnahmemodus"
+      ]
+    },
+    {
+      "id": "mode-live",
+      "title": "Live-Aufnahmemodus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "REC + PLAY",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          43
+        ],
+        "section": "10.2.3 LIVE RECORDING MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "REC + PLAY",
+      "steps": [
+        "Tastenschritt 1: REC + PLAY."
+      ],
+      "english_terms": [
+        "live recording",
+        "record live",
+        "live aufnehmen"
+      ],
+      "task_goals": [
+        "record_steps"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Live-Aufnahmemodus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "REC + PLAY"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "live recording",
+        "record live",
+        "live aufnehmen",
+        "Live-Aufnahmemodus"
+      ]
+    },
+    {
+      "id": "mode-live-toggle",
+      "title": "Live-Aufnahme quantisiert/unkwantisiert umschalten",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "REC + PLAY, PLAY",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          43
+        ],
+        "section": "10.2.3 LIVE RECORDING MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "REC + PLAY, PLAY",
+      "steps": [
+        "Tastenschritt 1: REC + PLAY.",
+        "Tastenschritt 2: PLAY."
+      ],
+      "english_terms": [
+        "unquantized recording",
+        "quantized recording",
+        "aufnahme quantisieren"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Live-Aufnahme quantisiert/unkwantisiert umschalten ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "REC + PLAY, PLAY"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "unquantized recording",
+        "quantized recording",
+        "aufnahme quantisieren",
+        "Live-Aufnahme quantisiert/unkwantisiert umschalten"
+      ]
+    },
+    {
+      "id": "mode-step",
+      "title": "Step-Aufnahmemodus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "REC + STOP",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          43,
+          44
+        ],
+        "section": "10.2.4 STEP RECORDING MODE",
+        "uncertainty": "Rest/Pause-Kürzel NO wird im Handbuch nicht ausdrücklich als „add rest“ für Step Record beschrieben."
+      },
+      "cheatsheet_page": 1,
+      "action": "REC + STOP",
+      "steps": [
+        "Tastenschritt 1: REC + STOP."
+      ],
+      "english_terms": [
+        "step recording",
+        "step record mode",
+        "step sequencer",
+        "Schrittaufnahme"
+      ],
+      "task_goals": [
+        "record_steps"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Step-Aufnahmemodus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "REC + STOP"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "step recording",
+        "step record mode",
+        "step sequencer",
+        "Schrittaufnahme",
+        "Step-Aufnahmemodus"
+      ]
+    },
+    {
+      "id": "mode-step-type",
+      "title": "Step-Aufnahmemodus-Typ umschalten",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "REC + STOP, STOP",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          43,
+          44
+        ],
+        "section": "10.2.4 STEP RECORDING MODE",
+        "uncertainty": "Rest/Pause-Kürzel NO wird im Handbuch nicht ausdrücklich als „add rest“ für Step Record beschrieben."
+      },
+      "cheatsheet_page": 1,
+      "action": "REC + STOP, STOP",
+      "steps": [
+        "Tastenschritt 1: REC + STOP.",
+        "Tastenschritt 2: STOP."
+      ],
+      "english_terms": [
+        "step recording type",
+        "step mode toggle",
+        "Schrittmodus umschalten"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Step-Aufnahmemodus-Typ umschalten ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "REC + STOP, STOP"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "step recording type",
+        "step mode toggle",
+        "Schrittmodus umschalten",
+        "Step-Aufnahmemodus-Typ umschalten"
+      ]
+    },
+    {
+      "id": "mode-euclidean",
+      "title": "Euclidean-Sequencer-Modus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "FUNC + [AMP], D-Param",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          44,
+          45
+        ],
+        "section": "10.3 SEQUENCER MENU (EUCLIDEAN MODE)",
+        "uncertainty": "FUNC+AMP öffnet das Sequencer-Menü und EUC schaltet den Modus; die Cheatsheet-Notation „D-param“ ist nicht eindeutig als Tastenschritt bestätigt."
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [AMP], D-Param",
+      "steps": [
+        "Tastenschritt 1: FUNC + [AMP].",
+        "Tastenschritt 2: D-Param."
+      ],
+      "english_terms": [
+        "euclidean sequencer",
+        "euclidean mode",
+        "euklidischer sequenzer"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Euclidean-Sequencer-Modus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [AMP], D-Param"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "euclidean sequencer",
+        "euclidean mode",
+        "euklidischer sequenzer",
+        "Euclidean-Sequencer-Modus"
+      ]
+    },
+    {
+      "id": "mode-song",
+      "title": "Song-Modus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "SONG + TRIG",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          50,
+          51,
+          90
+        ],
+        "section": "10.9 SONG MODE; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "SONG + TRIG",
+      "steps": [
+        "Tastenschritt 1: SONG + TRIG."
+      ],
+      "english_terms": [
+        "song mode",
+        "song starten",
+        "song view"
+      ],
+      "task_goals": [
+        "song_and_patterns"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Song-Modus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "SONG + TRIG"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "song mode",
+        "song starten",
+        "song view",
+        "Song-Modus"
+      ]
+    },
+    {
+      "id": "mode-song-exit",
+      "title": "Song-Modus verlassen",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "PTN + TRIG",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          50,
+          51,
+          90
+        ],
+        "section": "10.9 SONG MODE; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "PTN + TRIG",
+      "steps": [
+        "Tastenschritt 1: PTN + TRIG."
+      ],
+      "english_terms": [
+        "exit song mode",
+        "song verlassen"
+      ],
+      "task_goals": [
+        "song_and_patterns"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Song-Modus verlassen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PTN + TRIG"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "exit song mode",
+        "song verlassen",
+        "Song-Modus verlassen"
+      ]
+    },
+    {
+      "id": "mode-keyboard",
+      "title": "Keyboard-Modus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "Tastenkürzel im Cheatsheet nicht eindeutig gerendert (Spalte leer)",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          25,
+          90
+        ],
+        "section": "8.5.1 KEYBOARD MODE; 17. KEY COMBINATIONS",
+        "uncertainty": "Cheatsheet-Tastensymbol im PDF-Layout nicht erfasst; Handbuch nennt [KEYBOARD], aber das Sheet liefert für diesen Eintrag keine lesbare Kombination."
+      },
+      "cheatsheet_page": 1,
+      "action": "Tastenkürzel im Cheatsheet nicht eindeutig gerendert (Spalte leer)",
+      "steps": [
+        "Tastenschritt 1: Tastenkürzel im Cheatsheet nicht eindeutig gerendert (Spalte leer)."
+      ],
+      "english_terms": [
+        "keyboard mode",
+        "play chromatically",
+        "Tastaturmodus"
+      ],
+      "task_goals": [
+        "keyboard_play"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Keyboard-Modus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Tastenkürzel im Cheatsheet nicht eindeutig gerendert (Spalte leer)"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "keyboard mode",
+        "play chromatically",
+        "Tastaturmodus",
+        "Keyboard-Modus"
+      ]
+    },
+    {
+      "id": "mode-trig",
+      "title": "Trig-Modi wechseln",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "FUNC + UP / DOWN",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27,
+          28,
+          42,
+          89
+        ],
+        "section": "8.5.4 TRIG MODE; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + UP / DOWN",
+      "steps": [
+        "Tastenschritt 1: FUNC + UP / DOWN."
+      ],
+      "english_terms": [
+        "trig mode",
+        "trigger mode",
+        "Trig-Modus"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Trig-Modi wechseln ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + UP / DOWN"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "trig mode",
+        "trigger mode",
+        "Trig-Modus",
+        "Trig-Modi wechseln"
+      ]
+    },
+    {
+      "id": "mode-quick-mute",
+      "title": "Quick-Mute-Modus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "FUNC",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27
+        ],
+        "section": "8.5.3 MUTE MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC",
+      "steps": [
+        "Tastenschritt 1: FUNC."
+      ],
+      "english_terms": [
+        "quick mute",
+        "mute tracks quickly",
+        "Schnell-Stummschalten"
+      ],
+      "task_goals": [
+        "mute_and_fill"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Quick-Mute-Modus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "quick mute",
+        "mute tracks quickly",
+        "Schnell-Stummschalten",
+        "Quick-Mute-Modus"
+      ]
+    },
+    {
+      "id": "mode-mute",
+      "title": "Mute-Modus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "FUNC + TRK",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27
+        ],
+        "section": "8.5.3 MUTE MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + TRK",
+      "steps": [
+        "Tastenschritt 1: FUNC + TRK."
+      ],
+      "english_terms": [
+        "mute mode",
+        "track mute",
+        "Spur stummschalten"
+      ],
+      "task_goals": [
+        "mute_and_fill"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Mute-Modus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + TRK"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "mute mode",
+        "track mute",
+        "Spur stummschalten",
+        "Mute-Modus"
+      ]
+    },
+    {
+      "id": "mode-mute-type",
+      "title": "Mute-Modus-Typ umschalten",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "FUNC + TRK, TRK",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27
+        ],
+        "section": "8.5.3 MUTE MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + TRK, TRK",
+      "steps": [
+        "Tastenschritt 1: FUNC + TRK.",
+        "Tastenschritt 2: TRK."
+      ],
+      "english_terms": [
+        "mute mode type",
+        "mute behavior"
+      ],
+      "task_goals": [
+        "mute_and_fill"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Mute-Modus-Typ umschalten ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + TRK, TRK"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "mute mode type",
+        "mute behavior",
+        "Mute-Modus-Typ umschalten"
+      ]
+    },
+    {
+      "id": "mode-perform-kit",
+      "title": "Perform-Kit-Modus",
+      "category": "Modi",
+      "item_type": "shortcut",
+      "claim": "FUNC + [PRESET/KIT]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          52
+        ],
+        "section": "10.10 PERFORM KIT MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [PRESET/KIT]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [PRESET/KIT]."
+      ],
+      "english_terms": [],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Perform-Kit-Modus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [PRESET/KIT]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "Perform-Kit-Modus"
+      ]
+    },
+    {
+      "id": "grid-plock",
+      "title": "Parameter-Lock setzen",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "TRIG + PARAMS",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          42,
+          47
+        ],
+        "section": "10.2.2 GRID RECORDING MODE; 10.8.1 PARAMETER LOCKS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "TRIG + PARAMS",
+      "steps": [
+        "Tastenschritt 1: TRIG + PARAMS."
+      ],
+      "english_terms": [
+        "parameter lock",
+        "p-lock",
+        "lock parameter",
+        "Parameterautomatisierung"
+      ],
+      "task_goals": [
+        "parameter_locks"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Parameter-Lock setzen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRIG + PARAMS"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "parameter lock",
+        "p-lock",
+        "lock parameter",
+        "Parameterautomatisierung",
+        "Parameter-Lock setzen"
+      ]
+    },
+    {
+      "id": "grid-lock-trig",
+      "title": "Lock-Trig hinzufügen",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "FUNC + TRIG",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27,
+          28,
+          42,
+          89
+        ],
+        "section": "10.2.2 GRID RECORDING MODE; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + TRIG",
+      "steps": [
+        "Tastenschritt 1: FUNC + TRIG."
+      ],
+      "english_terms": [
+        "lock trig",
+        "parameter-only trig",
+        "Lock-Trigger"
+      ],
+      "task_goals": [
+        "parameter_locks"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Lock-Trig hinzufügen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + TRIG"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "lock trig",
+        "parameter-only trig",
+        "Lock-Trigger",
+        "Lock-Trig hinzufügen"
+      ]
+    },
+    {
+      "id": "grid-microtime",
+      "title": "Microtiming eines Trigs",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "In GRID RECORDING: [TRIG] halten + [LEFT] / [RIGHT]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          42,
+          45,
+          89
+        ],
+        "section": "10.4 MICRO TIMING; 17. KEY COMBINATIONS",
+        "uncertainty": "Das Handbuch beschreibt Halten einer oder mehrerer TRIG-Tasten und LEFT/RIGHT im GRID RECORDING. Das Cheatsheet kürzt dies zu TRIG + LEFT/RIGHT."
+      },
+      "cheatsheet_page": 1,
+      "action": "In GRID RECORDING einen oder mehrere [TRIG]-Tasten halten und [LEFT] / [RIGHT] drücken, um das Microtiming-Menü zu öffnen bzw. den Zeitversatz anzupassen.",
+      "steps": [
+        "GRID RECORDING aktivieren.",
+        "[TRIG] (für den betreffenden Note-Trig) halten und [LEFT] / [RIGHT] drücken.",
+        "Den Zeitversatz mit [LEFT] / [RIGHT] anpassen; zum Beenden [TRIG] loslassen."
+      ],
+      "english_terms": [
+        "micro timing",
+        "shift trig timing",
+        "timing verschieben"
+      ],
+      "task_goals": [
+        "edit_timing"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Der ausgewählte Note-Trig wird im aktiven Pattern zeitlich vor oder hinter den Beat verschoben.",
+      "controls": [
+        "[TRIG] halten",
+        "[LEFT] / [RIGHT]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "micro timing",
+        "shift trig timing",
+        "timing verschieben",
+        "Microtiming eines Trigs"
+      ]
+    },
+    {
+      "id": "grid-preview",
+      "title": "Trig vorhören",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "TRIG + YES",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          90
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "TRIG + YES",
+      "steps": [
+        "Tastenschritt 1: TRIG + YES."
+      ],
+      "english_terms": [
+        "preview trig",
+        "audition step",
+        "Trig vorhören"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Trig vorhören ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRIG + YES"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "preview trig",
+        "audition step",
+        "Trig vorhören",
+        "Trig vorhören"
+      ]
+    },
+    {
+      "id": "grid-preset-lock",
+      "title": "Preset-Lock",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "TRIG + LEVEL",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          48
+        ],
+        "section": "10.8.2 PRESET LOCKS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "TRIG + LEVEL",
+      "steps": [
+        "Tastenschritt 1: TRIG + LEVEL."
+      ],
+      "english_terms": [
+        "preset lock",
+        "sound lock"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Preset-Lock ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRIG + LEVEL"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "preset lock",
+        "sound lock",
+        "Preset-Lock"
+      ]
+    },
+    {
+      "id": "grid-page-select",
+      "title": "Seite auswählen",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "PAGE + TRIG 1–8 oder LEFT / RIGHT",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          42,
+          46
+        ],
+        "section": "10.2.2 GRID RECORDING MODE; 10.7 PAGE SETUP MENU",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "PAGE + TRIG 1–8 oder LEFT / RIGHT",
+      "steps": [
+        "Tastenschritt 1: PAGE + TRIG 1–8 oder LEFT / RIGHT."
+      ],
+      "english_terms": [
+        "select sequencer page",
+        "pattern page",
+        "Sequenzseite auswählen"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Seite auswählen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PAGE + TRIG 1–8 oder LEFT / RIGHT"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "select sequencer page",
+        "pattern page",
+        "Sequenzseite auswählen",
+        "Seite auswählen"
+      ]
+    },
+    {
+      "id": "grid-page-loop",
+      "title": "Seite(n) loopen / Seitenloop verlassen",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "PAGE + TRIG 9–16 / PAGE + NO",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          42,
+          46
+        ],
+        "section": "10.2.2 GRID RECORDING MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "PAGE + TRIG 9–16 / PAGE + NO",
+      "steps": [
+        "Tastenschritt 1: PAGE + TRIG 9–16 / PAGE + NO."
+      ],
+      "english_terms": [
+        "page loop",
+        "loop steps",
+        "Seitenloop"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Seite(n) loopen / Seitenloop verlassen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PAGE + TRIG 9–16 / PAGE + NO"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "page loop",
+        "loop steps",
+        "Seitenloop",
+        "Seite(n) loopen / Seitenloop verlassen"
+      ]
+    },
+    {
+      "id": "grid-shift",
+      "title": "Sequenz links/rechts verschieben",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "FUNC + LEFT / RIGHT",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          89
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + LEFT / RIGHT",
+      "steps": [
+        "Tastenschritt 1: FUNC + LEFT / RIGHT."
+      ],
+      "english_terms": [
+        "shift sequence",
+        "move trigs left right",
+        "Sequenz verschieben"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Sequenz links/rechts verschieben ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + LEFT / RIGHT"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "shift sequence",
+        "move trigs left right",
+        "Sequenz verschieben",
+        "Sequenz links/rechts verschieben"
+      ]
+    },
+    {
+      "id": "grid-track",
+      "title": "Andere Spur auswählen",
+      "category": "Grid-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "TRK + TRIG",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          42
+        ],
+        "section": "10.2.2 GRID RECORDING MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "TRK + TRIG",
+      "steps": [
+        "Tastenschritt 1: TRK + TRIG."
+      ],
+      "english_terms": [
+        "select track",
+        "choose track",
+        "Spur wechseln"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Andere Spur auswählen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRK + TRIG"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "select track",
+        "choose track",
+        "Spur wechseln",
+        "Andere Spur auswählen"
+      ]
+    },
+    {
+      "id": "live-erase-lock",
+      "title": "Locks an der Abspielposition löschen",
+      "category": "Live-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "NO (halten) + PARAMS; während Sequencer läuft",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          47
+        ],
+        "section": "10.8.1 PARAMETER LOCKS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "NO (halten) + PARAMS; während Sequencer läuft",
+      "steps": [
+        "Tastenschritt 1: NO (halten) + PARAMS; während Sequencer läuft."
+      ],
+      "english_terms": [
+        "erase parameter locks",
+        "remove p-locks live",
+        "Locks löschen"
+      ],
+      "task_goals": [
+        "parameter_locks"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Locks an der Abspielposition löschen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "NO (halten) + PARAMS; während Sequencer läuft"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "erase parameter locks",
+        "remove p-locks live",
+        "Locks löschen",
+        "Locks an der Abspielposition löschen"
+      ]
+    },
+    {
+      "id": "live-exit",
+      "title": "Live-Aufnahmemodus verlassen",
+      "category": "Live-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "PLAY",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          43
+        ],
+        "section": "10.2.3 LIVE RECORDING MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "PLAY",
+      "steps": [
+        "Tastenschritt 1: PLAY."
+      ],
+      "english_terms": [
+        "stop live recording",
+        "exit live record"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Live-Aufnahmemodus verlassen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PLAY"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "stop live recording",
+        "exit live record",
+        "Live-Aufnahmemodus verlassen"
+      ]
+    },
+    {
+      "id": "euclidean-grid",
+      "title": "Euclidean-Modus in Grid-Aufnahme umwandeln",
+      "category": "Euclidean",
+      "item_type": "shortcut",
+      "claim": "FUNC + D-Param",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          44,
+          45
+        ],
+        "section": "10.3 SEQUENCER MENU (EUCLIDEAN MODE)",
+        "uncertainty": "FUNC+AMP öffnet das Sequencer-Menü und EUC schaltet den Modus; die Cheatsheet-Notation „D-param“ ist nicht eindeutig als Tastenschritt bestätigt."
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + D-Param",
+      "steps": [
+        "Tastenschritt 1: FUNC + D-Param."
+      ],
+      "english_terms": [],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Euclidean-Modus in Grid-Aufnahme umwandeln ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + D-Param"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "Euclidean-Modus in Grid-Aufnahme umwandeln"
+      ]
+    },
+    {
+      "id": "step-rest",
+      "title": "Pause/Rest hinzufügen",
+      "category": "Step-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "NO",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          43,
+          44
+        ],
+        "section": "10.2.4 STEP RECORDING MODE",
+        "uncertainty": "Rest/Pause-Kürzel NO wird im Handbuch nicht ausdrücklich als „add rest“ für Step Record beschrieben."
+      },
+      "cheatsheet_page": 1,
+      "action": "NO",
+      "steps": [
+        "Tastenschritt 1: NO."
+      ],
+      "english_terms": [
+        "add rest",
+        "insert rest",
+        "Pause einfügen"
+      ],
+      "task_goals": [
+        "record_steps"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Pause/Rest hinzufügen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "NO"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "add rest",
+        "insert rest",
+        "Pause einfügen",
+        "Pause/Rest hinzufügen"
+      ]
+    },
+    {
+      "id": "step-active",
+      "title": "Aktiven Step ändern",
+      "category": "Step-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "LEFT / RIGHT",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          43,
+          44
+        ],
+        "section": "10.2.4 STEP RECORDING MODE",
+        "uncertainty": "Rest/Pause-Kürzel NO wird im Handbuch nicht ausdrücklich als „add rest“ für Step Record beschrieben."
+      },
+      "cheatsheet_page": 1,
+      "action": "LEFT / RIGHT",
+      "steps": [
+        "Tastenschritt 1: LEFT / RIGHT."
+      ],
+      "english_terms": [
+        "change active step",
+        "select step"
+      ],
+      "task_goals": [
+        "record_steps"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Aktiven Step ändern ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "LEFT / RIGHT"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "change active step",
+        "select step",
+        "Aktiven Step ändern"
+      ]
+    },
+    {
+      "id": "step-keyboard",
+      "title": "Keyboard anzeigen",
+      "category": "Step-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "im Cheatsheet ohne Tastenkombination",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          43,
+          44
+        ],
+        "section": "10.2.4 STEP RECORDING MODE",
+        "uncertainty": "Rest/Pause-Kürzel NO wird im Handbuch nicht ausdrücklich als „add rest“ für Step Record beschrieben."
+      },
+      "cheatsheet_page": 1,
+      "action": "im Cheatsheet ohne Tastenkombination",
+      "steps": [
+        "Tastenschritt 1: im Cheatsheet ohne Tastenkombination."
+      ],
+      "english_terms": [],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Keyboard anzeigen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "im Cheatsheet ohne Tastenkombination"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "Keyboard anzeigen"
+      ]
+    },
+    {
+      "id": "step-jump",
+      "title": "Trig mit Halte-Länge (Jump-Modus)",
+      "category": "Step-Aufnahme",
+      "item_type": "shortcut",
+      "claim": "YES halten + TRIG",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          43,
+          44
+        ],
+        "section": "10.2.4 STEP RECORDING MODE",
+        "uncertainty": "Rest/Pause-Kürzel NO wird im Handbuch nicht ausdrücklich als „add rest“ für Step Record beschrieben."
+      },
+      "cheatsheet_page": 1,
+      "action": "YES halten + TRIG",
+      "steps": [
+        "Tastenschritt 1: YES halten + TRIG."
+      ],
+      "english_terms": [
+        "jump mode",
+        "trig length",
+        "Trig-Länge"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Trig mit Halte-Länge (Jump-Modus) ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "YES halten + TRIG"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "jump mode",
+        "trig length",
+        "Trig-Länge",
+        "Trig mit Halte-Länge (Jump-Modus)"
+      ]
+    },
+    {
+      "id": "save-project",
+      "title": "Projekt speichern",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "FUNC + [SETTINGS]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          89
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [SETTINGS]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [SETTINGS]."
+      ],
+      "english_terms": [
+        "save project",
+        "Projekt sichern"
+      ],
+      "task_goals": [
+        "save_recover"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Projekt speichern ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [SETTINGS]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "save project",
+        "Projekt sichern",
+        "Projekt speichern"
+      ]
+    },
+    {
+      "id": "save-trig-preset",
+      "title": "Trig als Preset speichern (Grid Rec)",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "TRIG + [PRESET/KIT]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27,
+          28,
+          42,
+          89
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "TRIG + [PRESET/KIT]",
+      "steps": [
+        "Tastenschritt 1: TRIG + [PRESET/KIT]."
+      ],
+      "english_terms": [
+        "save trig sound",
+        "save sound as preset"
+      ],
+      "task_goals": [
+        "choose_sound"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Trig als Preset speichern (Grid Rec) ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRIG + [PRESET/KIT]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "save trig sound",
+        "save sound as preset",
+        "Trig als Preset speichern (Grid Rec)"
+      ]
+    },
+    {
+      "id": "save-kit",
+      "title": "Kit speichern (Perform Kit)",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "[PRESET/KIT] + YES",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          52
+        ],
+        "section": "10.10.1 PERFORM KIT MODE ACTIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "[PRESET/KIT] + YES",
+      "steps": [
+        "Tastenschritt 1: [PRESET/KIT] + YES."
+      ],
+      "english_terms": [
+        "save kit",
+        "save all track sounds"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Kit speichern (Perform Kit) ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "[PRESET/KIT] + YES"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "save kit",
+        "save all track sounds",
+        "Kit speichern (Perform Kit)"
+      ]
+    },
+    {
+      "id": "revert-kit",
+      "title": "Geändertes Kit zurücksetzen (Perform Kit)",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "[PRESET/KIT] + NO",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          52
+        ],
+        "section": "10.10.1 PERFORM KIT MODE ACTIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "[PRESET/KIT] + NO",
+      "steps": [
+        "Tastenschritt 1: [PRESET/KIT] + NO."
+      ],
+      "english_terms": [
+        "reload kit",
+        "undo kit edits"
+      ],
+      "task_goals": [
+        "save_recover"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Geändertes Kit zurücksetzen (Perform Kit) ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "[PRESET/KIT] + NO"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "reload kit",
+        "undo kit edits",
+        "Geändertes Kit zurücksetzen (Perform Kit)"
+      ]
+    },
+    {
+      "id": "temp-save",
+      "title": "Pattern temporär speichern",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "FUNC + YES",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49,
+          50,
+          89
+        ],
+        "section": "10.8.6 TEMPORARY SAVE AND RELOAD PATTERN COMMANDS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + YES",
+      "steps": [
+        "Tastenschritt 1: FUNC + YES."
+      ],
+      "english_terms": [
+        "temporary pattern save",
+        "snapshot pattern"
+      ],
+      "task_goals": [
+        "save_recover"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Pattern temporär speichern ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + YES"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "temporary pattern save",
+        "snapshot pattern",
+        "Pattern temporär speichern"
+      ]
+    },
+    {
+      "id": "reload-pattern",
+      "title": "Pattern neu laden",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "FUNC + NO",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49,
+          50,
+          89
+        ],
+        "section": "10.8.6 TEMPORARY SAVE AND RELOAD PATTERN COMMANDS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + NO",
+      "steps": [
+        "Tastenschritt 1: FUNC + NO."
+      ],
+      "english_terms": [
+        "reload pattern",
+        "undo pattern edits"
+      ],
+      "task_goals": [
+        "save_recover"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Pattern neu laden ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + NO"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "reload pattern",
+        "undo pattern edits",
+        "Pattern neu laden"
+      ]
+    },
+    {
+      "id": "reload-preset",
+      "title": "Preset neu laden",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "TRK + TRIG + NO",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          89
+        ],
+        "section": "11.1 EDITING THE TRACK PARAMETERS; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "TRK + TRIG + NO",
+      "steps": [
+        "Tastenschritt 1: TRK + TRIG + NO."
+      ],
+      "english_terms": [
+        "reload track preset",
+        "undo preset edits"
+      ],
+      "task_goals": [
+        "save_recover",
+        "choose_sound"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Preset neu laden ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRK + TRIG + NO"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "reload track preset",
+        "undo preset edits",
+        "Preset neu laden"
+      ]
+    },
+    {
+      "id": "reload-param-page",
+      "title": "Parameterseite neu laden",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "[PARAMETER] + NO",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          89
+        ],
+        "section": "11.1 EDITING THE TRACK PARAMETERS; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "[PARAMETER] + NO",
+      "steps": [
+        "Tastenschritt 1: [PARAMETER] + NO."
+      ],
+      "english_terms": [
+        "reload parameter page",
+        "undo parameter edits"
+      ],
+      "task_goals": [
+        "save_recover"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Parameterseite neu laden ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "[PARAMETER] + NO"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "reload parameter page",
+        "undo parameter edits",
+        "Parameterseite neu laden"
+      ]
+    },
+    {
+      "id": "reset-params",
+      "title": "Parameter auf Standard zurücksetzen",
+      "category": "Speichern",
+      "item_type": "shortcut",
+      "claim": "PARAMS + NO",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          90
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": "Das Cheatsheet nennt PARAMS + NO zum Rücksetzen auf Standard; das Manual listet DATA ENTRY + NO zum Standardwert sowie [PARAMETER] + NO zum letzten gespeicherten Stand. Die Cheatsheet-Kombination wird daher nicht als bestätigt behandelt."
+      },
+      "cheatsheet_page": 1,
+      "action": "PARAMS + NO",
+      "steps": [
+        "Tastenschritt 1: PARAMS + NO."
+      ],
+      "english_terms": [
+        "reset parameters",
+        "parameter defaults"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Parameter auf Standard zurücksetzen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PARAMS + NO"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "reset parameters",
+        "parameter defaults",
+        "Parameter auf Standard zurücksetzen"
+      ]
+    },
+    {
+      "id": "song-edit",
+      "title": "Song bearbeiten",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + SONG",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          50,
+          51,
+          90
+        ],
+        "section": "10.9.1 THE SONG EDIT SCREEN; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + SONG",
+      "steps": [
+        "Tastenschritt 1: FUNC + SONG."
+      ],
+      "english_terms": [
+        "edit song",
+        "song editor"
+      ],
+      "task_goals": [
+        "song_and_patterns"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Song bearbeiten ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + SONG"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "edit song",
+        "song editor",
+        "Song bearbeiten"
+      ]
+    },
+    {
+      "id": "quantize",
+      "title": "Quantisierungs-Setup",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + [TRIG PARAMETERS]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          45,
+          89
+        ],
+        "section": "10.6 QUANTIZE MENU; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [TRIG PARAMETERS]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [TRIG PARAMETERS]."
+      ],
+      "english_terms": [
+        "quantize setup",
+        "timing quantize"
+      ],
+      "task_goals": [
+        "edit_timing"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Quantisierungs-Setup ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [TRIG PARAMETERS]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "quantize setup",
+        "timing quantize",
+        "Quantisierungs-Setup"
+      ]
+    },
+    {
+      "id": "machine-select",
+      "title": "Machine wählen",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + [SRC], Liste: LEFT / RIGHT",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          93
+        ],
+        "section": "A.1 ASSIGNING MACHINES TO THE ACTIVE TRACK",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [SRC], Liste: LEFT / RIGHT",
+      "steps": [
+        "Tastenschritt 1: FUNC + [SRC].",
+        "Tastenschritt 2: Liste: LEFT / RIGHT."
+      ],
+      "english_terms": [
+        "select machine",
+        "choose machine"
+      ],
+      "task_goals": [
+        "choose_sound"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Machine wählen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [SRC], Liste: LEFT / RIGHT"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "select machine",
+        "choose machine",
+        "Machine wählen"
+      ]
+    },
+    {
+      "id": "kit-track-setup",
+      "title": "Kit-/Track-Setup",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + [FLTR]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          37,
+          89
+        ],
+        "section": "9.8 THE SETUP MENU; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [FLTR]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [FLTR]."
+      ],
+      "english_terms": [
+        "kit track setup",
+        "track settings"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Kit-/Track-Setup ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [FLTR]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "kit track setup",
+        "track settings",
+        "Kit-/Track-Setup"
+      ]
+    },
+    {
+      "id": "send-fx",
+      "title": "Send-FX-Seiten",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + [FX]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          89
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [FX]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [FX]."
+      ],
+      "english_terms": [
+        "send effects",
+        "FX send page"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Send-FX-Seiten ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [FX]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "send effects",
+        "FX send page",
+        "Send-FX-Seiten"
+      ]
+    },
+    {
+      "id": "master-pages",
+      "title": "Masterseiten",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + [MOD]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          89
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [MOD]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [MOD]."
+      ],
+      "english_terms": [
+        "master effects pages",
+        "master page"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Masterseiten ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [MOD]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "master effects pages",
+        "master page",
+        "Masterseiten"
+      ]
+    },
+    {
+      "id": "page-setup",
+      "title": "Page-Setup",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + PAGE",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          42,
+          46,
+          89
+        ],
+        "section": "10.7 PAGE SETUP MENU; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + PAGE",
+      "steps": [
+        "Tastenschritt 1: FUNC + PAGE."
+      ],
+      "english_terms": [
+        "page setup",
+        "sequence length"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Page-Setup ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + PAGE"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "page setup",
+        "sequence length",
+        "Page-Setup"
+      ]
+    },
+    {
+      "id": "keyboard-setup",
+      "title": "Keyboard-Setup",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "FUNC + [KEYBOARD]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          26,
+          89
+        ],
+        "section": "8.5.2 KEYBOARD SETUP MENU; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [KEYBOARD]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [KEYBOARD]."
+      ],
+      "english_terms": [
+        "keyboard setup",
+        "keyboard settings"
+      ],
+      "task_goals": [
+        "keyboard_play"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Keyboard-Setup ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [KEYBOARD]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "keyboard setup",
+        "keyboard settings",
+        "Keyboard-Setup"
+      ]
+    },
+    {
+      "id": "pattern-chain",
+      "title": "Pattern-Chain-Setup",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "PTN, dann FUNC + YES",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          41,
+          89
+        ],
+        "section": "10.1.3 CHAINS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "PTN, dann FUNC + YES",
+      "steps": [
+        "Tastenschritt 1: PTN.",
+        "Tastenschritt 2: dann FUNC + YES."
+      ],
+      "english_terms": [
+        "pattern chain",
+        "chain patterns"
+      ],
+      "task_goals": [
+        "song_and_patterns"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Pattern-Chain-Setup ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PTN, dann FUNC + YES"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "pattern chain",
+        "chain patterns",
+        "Pattern-Chain-Setup"
+      ]
+    },
+    {
+      "id": "control-all",
+      "title": "Control All / zurücknehmen",
+      "category": "Seiten und Bearbeitung",
+      "item_type": "shortcut",
+      "claim": "TRK + PARAMS (TRK halten + NO zum Revert)",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          19,
+          37,
+          89
+        ],
+        "section": "6.2.2 CONTROL ALL; 9.8.1 KIT",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "TRK + PARAMS (TRK halten + NO zum Revert)",
+      "steps": [
+        "Tastenschritt 1: TRK + PARAMS (TRK halten + NO zum Revert)."
+      ],
+      "english_terms": [
+        "control all",
+        "change all tracks parameters"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Control All / zurücknehmen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRK + PARAMS (TRK halten + NO zum Revert)"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "control all",
+        "change all tracks parameters",
+        "Control All / zurücknehmen"
+      ]
+    },
+    {
+      "id": "fill-hold",
+      "title": "Fill außerhalb Grid-Aufnahme",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "PAGE halten",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49,
+          90
+        ],
+        "section": "10.8.4 FILL MODE; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "PAGE halten",
+      "steps": [
+        "Tastenschritt 1: PAGE halten."
+      ],
+      "english_terms": [
+        "fill mode",
+        "hold fill"
+      ],
+      "task_goals": [
+        "mute_and_fill"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Fill außerhalb Grid-Aufnahme ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PAGE halten"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "fill mode",
+        "hold fill",
+        "Fill außerhalb Grid-Aufnahme"
+      ]
+    },
+    {
+      "id": "fill-one",
+      "title": "Fill für einen Zyklus / Fill latch",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "YES + PAGE / PAGE + YES halten, PAGE loslassen",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49,
+          90
+        ],
+        "section": "10.8.4 FILL MODE; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "YES + PAGE / PAGE + YES halten, PAGE loslassen",
+      "steps": [
+        "Tastenschritt 1: YES + PAGE / PAGE + YES halten.",
+        "Tastenschritt 2: PAGE loslassen."
+      ],
+      "english_terms": [
+        "one cycle fill",
+        "latch fill"
+      ],
+      "task_goals": [
+        "mute_and_fill"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Fill für einen Zyklus / Fill latch ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "YES + PAGE / PAGE + YES halten, PAGE loslassen"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "one cycle fill",
+        "latch fill",
+        "Fill für einen Zyklus / Fill latch"
+      ]
+    },
+    {
+      "id": "tempo-nudge",
+      "title": "Tempo vorübergehend nudgen",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "LEFT / RIGHT",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          23,
+          89
+        ],
+        "section": "7.3.1 TEMPO; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "LEFT / RIGHT",
+      "steps": [
+        "Tastenschritt 1: LEFT / RIGHT."
+      ],
+      "english_terms": [
+        "nudge tempo",
+        "tempo adjustment"
+      ],
+      "task_goals": [
+        "edit_timing",
+        "tempo"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Tempo vorübergehend nudgen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "LEFT / RIGHT"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "nudge tempo",
+        "tempo adjustment",
+        "Tempo vorübergehend nudgen"
+      ]
+    },
+    {
+      "id": "tap-tempo",
+      "title": "Tap Tempo",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "FUNC + [TEMPO]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          23,
+          89
+        ],
+        "section": "7.3.1 TEMPO; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + [TEMPO]",
+      "steps": [
+        "Tastenschritt 1: FUNC + [TEMPO]."
+      ],
+      "english_terms": [
+        "tap tempo",
+        "set tempo by tapping"
+      ],
+      "task_goals": [
+        "tempo"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Tap Tempo ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + [TEMPO]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "tap tempo",
+        "set tempo by tapping",
+        "Tap Tempo"
+      ]
+    },
+    {
+      "id": "keyboard-octave",
+      "title": "Oktavbereich im Keyboard-Modus",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "[KEYBOARD] + UP / DOWN",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          25,
+          26
+        ],
+        "section": "8.5.1 KEYBOARD MODE; 8.5.2 KEYBOARD SETUP MENU",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "[KEYBOARD] + UP / DOWN",
+      "steps": [
+        "Tastenschritt 1: [KEYBOARD] + UP / DOWN."
+      ],
+      "english_terms": [
+        "keyboard octave",
+        "change octave"
+      ],
+      "task_goals": [
+        "keyboard_play"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Oktavbereich im Keyboard-Modus ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "[KEYBOARD] + UP / DOWN"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "keyboard octave",
+        "change octave",
+        "Oktavbereich im Keyboard-Modus"
+      ]
+    },
+    {
+      "id": "randomize",
+      "title": "Parameterseite randomisieren",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "[PARAMETER] + YES",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          90
+        ],
+        "section": "11.1 EDITING THE TRACK PARAMETERS; 17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "[PARAMETER] + YES",
+      "steps": [
+        "Tastenschritt 1: [PARAMETER] + YES."
+      ],
+      "english_terms": [
+        "randomize parameters",
+        "parameter randomization"
+      ],
+      "task_goals": [
+        "sound_design"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Parameterseite randomisieren ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "[PARAMETER] + YES"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "randomize parameters",
+        "parameter randomization",
+        "Parameterseite randomisieren"
+      ]
+    },
+    {
+      "id": "banks",
+      "title": "Bank wechseln",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "PTN + LEFT / RIGHT",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          40,
+          89
+        ],
+        "section": "10.1.1 SELECTING BANK AND PATTERN",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "PTN + LEFT / RIGHT",
+      "steps": [
+        "Tastenschritt 1: PTN + LEFT / RIGHT."
+      ],
+      "english_terms": [
+        "select bank",
+        "change bank"
+      ],
+      "task_goals": [
+        "song_and_patterns"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Bank wechseln ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PTN + LEFT / RIGHT"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "select bank",
+        "change bank",
+        "Bank wechseln"
+      ]
+    },
+    {
+      "id": "prepare-mutes",
+      "title": "Mute(s) vorbereiten",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "FUNC + ausgewählte TRIGs; FUNC loslassen",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27
+        ],
+        "section": "8.5.3 MUTE MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + ausgewählte TRIGs; FUNC loslassen",
+      "steps": [
+        "Tastenschritt 1: FUNC + ausgewählte TRIGs; FUNC loslassen."
+      ],
+      "english_terms": [
+        "prepare mutes",
+        "queue mutes"
+      ],
+      "task_goals": [
+        "mute_and_fill"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Mute(s) vorbereiten ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + ausgewählte TRIGs; FUNC loslassen"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "prepare mutes",
+        "queue mutes",
+        "Mute(s) vorbereiten"
+      ]
+    },
+    {
+      "id": "browser-preview",
+      "title": "Sample/Preset im Browser abspielen",
+      "category": "Andere",
+      "item_type": "shortcut",
+      "claim": "FUNC + YES",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          90
+        ],
+        "section": "17. KEY COMBINATIONS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 1,
+      "action": "FUNC + YES",
+      "steps": [
+        "Tastenschritt 1: FUNC + YES."
+      ],
+      "english_terms": [
+        "preview sample",
+        "preview preset",
+        "audition browser item"
+      ],
+      "task_goals": [
+        "choose_sound",
+        "sample_work"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Sample/Preset im Browser abspielen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "FUNC + YES"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "preview sample",
+        "preview preset",
+        "audition browser item",
+        "Sample/Preset im Browser abspielen"
+      ]
+    },
+    {
+      "id": "copy-general",
+      "title": "Kontextabhängige Copy/Paste-Funktionen",
+      "category": "Kopieren",
+      "item_type": "tip",
+      "claim": "Copy/paste ist kontextabhängig; im Default-View Pattern, in Grid-Aufnahme Track-Sequenz und im Song-Edit eine Zeile. Außerdem nennt das Sheet Naming-Screens und Mod-Matrix.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          19,
+          49,
+          51
+        ],
+        "section": "6.4 COPY, CLEAR, AND PASTE OPERATIONS; 10.8.5 COPY, PASTE AND CLEAR OPERATIONS; 10.9.2 CREATING AND EDITING A SONG",
+        "uncertainty": "Handbuch bestätigt allgemeine Kontextabhängigkeit, aber nicht alle vom Cheatsheet genannten Orte/Funktionen."
+      },
+      "cheatsheet_page": 2,
+      "action": "Copy/paste ist kontextabhängig; im Default-View Pattern, in Grid-Aufnahme Track-Sequenz und im Song-Edit eine Zeile. Außerdem nennt das Sheet Naming-Screens und Mod-Matrix.",
+      "steps": [
+        "Copy/paste ist kontextabhängig",
+        "im Default-View Pattern, in Grid-Aufnahme Track-Sequenz und im Song-Edit eine Zeile.",
+        "Außerdem nennt das Sheet Naming-Screens und Mod-Matrix."
+      ],
+      "english_terms": [
+        "copy paste",
+        "copy and paste",
+        "duplicate",
+        "copy workflow",
+        "Kopieren einfügen"
+      ],
+      "task_goals": [
+        "copy_pattern"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Kontextabhängige Copy/Paste-Funktionen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Copy/paste ist kontextabhängig; im Default-View Pattern, in Grid-Aufnahme Track-Sequenz und im Song-Edit eine Zeile. Außerdem nennt das Sheet Naming-Screens und Mod-Matrix."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "copy paste",
+        "copy and paste",
+        "duplicate",
+        "copy workflow",
+        "Kopieren einfügen",
+        "Kontextabhängige Copy/Paste-Funktionen"
+      ]
+    },
+    {
+      "id": "copy-preset",
+      "title": "Preset kopieren/einfügen",
+      "category": "Kopieren",
+      "item_type": "copy_workflow",
+      "claim": "[TRK] + [TRIG 1–16] + [RECORD] → [TRK] + [TRIG 1–16] + [STOP]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          36,
+          89
+        ],
+        "section": "9.5 EDITING A PRESET; 17. KEY COMBINATIONS",
+        "uncertainty": "Die Folge ist im OS-1.17-Handbuch aufgelistet. Zielspur vor dem Einfügen auswählen."
+      },
+      "cheatsheet_page": 2,
+      "action": "Kopiert das vollständige Preset (Einstellungen und Sample) der gewählten Spur in eine andere Spur.",
+      "steps": [
+        "Wähle die Quellspur mit [TRK] + [TRIG 1–16].",
+        "Drücke [TRK] + [TRIG 1–16] + [RECORD], um das Preset zu kopieren.",
+        "Wähle die Zielspur mit [TRK] + [TRIG 1–16].",
+        "Drücke [TRK] + [TRIG 1–16] + [STOP], um es einzufügen."
+      ],
+      "english_terms": [
+        "copy track preset",
+        "duplicate sound",
+        "copy sound to another track",
+        "preset kopieren",
+        "preset copy",
+        "copy sound to track",
+        "track preset"
+      ],
+      "task_goals": [
+        "copy_track"
+      ],
+      "why_it_works": "Praktische Orientierung: Quelle und Ziel werden getrennt festgelegt, bevor die Einfügeaktion erfolgt. Dadurch bleibt erkennbar, welcher Inhalt übertragen werden soll. Diese Begründung beschreibt den Arbeitsablauf und keine zusätzliche Herstellerfunktion.",
+      "expected_outcome": "Kopiert das vollständige Preset (Einstellungen und Sample) der gewählten Spur in eine andere Spur.",
+      "controls": [
+        "[TRK]",
+        "[TRIG 1–16]",
+        "[RECORD]",
+        "[STOP]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "preset copy",
+        "copy sound to track",
+        "track preset"
+      ]
+    },
+    {
+      "id": "copy-trigs",
+      "title": "Trig samt Parameter-Locks kopieren/einfügen",
+      "category": "Kopieren",
+      "item_type": "copy_workflow",
+      "claim": "[TRIG] halten + [RECORD] → Ziel-[TRIG] halten + [STOP]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49,
+          89
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS; 17. KEY COMBINATIONS",
+        "uncertainty": "Der Cheatsheet-Kurzbefehl TRIG + REC/STOP lässt das im Handbuch geforderte Halten und den Grid-Recording-Kontext weg. Die Kartenfolge folgt dem Handbuch."
+      },
+      "cheatsheet_page": 2,
+      "action": "Kopiert einen oder mehrere Sequencer-Trigs einschließlich ihrer Parameter-Locks. Grid Recording muss aktiv sein.",
+      "steps": [
+        "Aktiviere Grid Recording.",
+        "Halte den Quell-[TRIG] (oder mehrere Quell-Trigs) und drücke [RECORD].",
+        "Halte den Ziel-[TRIG] und drücke [STOP], um die Trigs samt Locks einzufügen."
+      ],
+      "english_terms": [
+        "copy trig",
+        "copy step",
+        "copy parameter locks",
+        "duplicate sequencer step",
+        "Trig kopieren",
+        "trig copy",
+        "step copy",
+        "copy locks",
+        "copy sequencer steps"
+      ],
+      "task_goals": [
+        "copy_track",
+        "clear_content",
+        "parameter_locks"
+      ],
+      "why_it_works": "Praktische Orientierung: Quelle und Ziel werden getrennt festgelegt, bevor die Einfügeaktion erfolgt. Dadurch bleibt erkennbar, welcher Inhalt übertragen werden soll. Diese Begründung beschreibt den Arbeitsablauf und keine zusätzliche Herstellerfunktion.",
+      "expected_outcome": "Kopiert einen oder mehrere Sequencer-Trigs einschließlich ihrer Parameter-Locks. Grid Recording muss aktiv sein.",
+      "controls": [
+        "[TRIG] halten",
+        "[RECORD]",
+        "Ziel-[TRIG] halten",
+        "[STOP]",
+        "Grid Recording"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "trig copy",
+        "step copy",
+        "copy locks",
+        "copy sequencer steps"
+      ]
+    },
+    {
+      "id": "copy-param",
+      "title": "Parameter kopieren/einfügen",
+      "category": "Kopieren",
+      "item_type": "copy_workflow",
+      "claim": "[PARAMETER] + [RECORD] → Zielspur wählen → derselbe [PARAMETER] + [STOP]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS",
+        "uncertainty": "Das Handbuch beschreibt eine vollständige Parameterseite; der Cheatsheet-Platzhalter [PARAM] ist in der Karte ausdrücklich als [PARAMETER]-Seitentaste dargestellt."
+      },
+      "cheatsheet_page": 2,
+      "action": "Kopiert eine Parameterseite mit allen Einstellungen auf eine andere Spur.",
+      "steps": [
+        "Wähle die zu kopierende Parameterseite mit ihrer [PARAMETER]-Taste.",
+        "Drücke [PARAMETER] + [RECORD].",
+        "Wähle die Zielspur.",
+        "Drücke dieselbe [PARAMETER]-Taste + [STOP], um die Seite einzufügen."
+      ],
+      "english_terms": [
+        "copy parameter page",
+        "copy page settings",
+        "parameterseite kopieren",
+        "parameter page copy",
+        "parameter copy"
+      ],
+      "task_goals": [
+        "copy_page"
+      ],
+      "why_it_works": "Praktische Orientierung: Quelle und Ziel werden getrennt festgelegt, bevor die Einfügeaktion erfolgt. Dadurch bleibt erkennbar, welcher Inhalt übertragen werden soll. Diese Begründung beschreibt den Arbeitsablauf und keine zusätzliche Herstellerfunktion.",
+      "expected_outcome": "Kopiert eine Parameterseite mit allen Einstellungen auf eine andere Spur.",
+      "controls": [
+        "[PARAMETER]",
+        "[RECORD]",
+        "Zielspur",
+        "[STOP]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "parameter page copy",
+        "copy page settings",
+        "parameter copy"
+      ]
+    },
+    {
+      "id": "copy-pattern",
+      "title": "Pattern kopieren/einfügen",
+      "category": "Kopieren",
+      "item_type": "copy_workflow",
+      "claim": "Außerhalb Grid Recording: [FUNC] + [RECORD] → Zielpattern wählen → [FUNC] + [STOP]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49,
+          89
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS; 17. KEY COMBINATIONS",
+        "uncertainty": "Das Handbuchverfahren ist FUNC+RECORD/FUNC+STOP außerhalb Grid Recording. Das Cheatsheet nennt zusätzlich PTN+TRIG+REC/STOP; diese abweichende Variante wird hier nicht als OS-1.17-Verfahren dargestellt."
+      },
+      "cheatsheet_page": 2,
+      "action": "Kopiert das aktive Pattern in einen Pattern-Slot derselben oder einer anderen Bank.",
+      "steps": [
+        "Deaktiviere Grid Recording.",
+        "Drücke [FUNC] + [RECORD], um das aktive Pattern zu kopieren.",
+        "Wähle den Ziel-Pattern-Slot (bei Bedarf in einer anderen Bank).",
+        "Drücke [FUNC] + [STOP], um das Pattern einzufügen."
+      ],
+      "english_terms": [
+        "copy pattern",
+        "duplicate pattern",
+        "copy pattern to another bank",
+        "Pattern duplizieren",
+        "pattern copy",
+        "cross bank copy"
+      ],
+      "task_goals": [
+        "copy_pattern",
+        "clear_content"
+      ],
+      "why_it_works": "Praktische Orientierung: Quelle und Ziel werden getrennt festgelegt, bevor die Einfügeaktion erfolgt. Dadurch bleibt erkennbar, welcher Inhalt übertragen werden soll. Diese Begründung beschreibt den Arbeitsablauf und keine zusätzliche Herstellerfunktion.",
+      "expected_outcome": "Kopiert das aktive Pattern in einen Pattern-Slot derselben oder einer anderen Bank.",
+      "controls": [
+        "[FUNC]",
+        "[RECORD]",
+        "Pattern-/Bankauswahl",
+        "[STOP]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "pattern copy",
+        "duplicate pattern",
+        "cross bank copy"
+      ]
+    },
+    {
+      "id": "copy-page",
+      "title": "Parameterseite kopieren/einfügen",
+      "category": "Kopieren",
+      "item_type": "copy_workflow",
+      "claim": "[PAGE] + [RECORD] → Ziel-Track-Page wählen → [PAGE] + [STOP]",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS",
+        "uncertainty": "Handbuch beschreibt diese Kombination für Track-Seiten (nicht eine undifferenzierte Parameterseite)."
+      },
+      "cheatsheet_page": 2,
+      "action": "Kopiert die aktive Track-Seite. Diese Operation betrifft die aktive Track-Page.",
+      "steps": [
+        "Wähle mit [PAGE] die Quellseite.",
+        "Drücke [PAGE] + [RECORD].",
+        "Wähle die Ziel-Track-Page.",
+        "Drücke [PAGE] + [STOP], um sie einzufügen."
+      ],
+      "english_terms": [
+        "copy track page",
+        "duplicate page",
+        "pattern page copy",
+        "track page copy",
+        "copy sequencer page"
+      ],
+      "task_goals": [
+        "copy_page",
+        "clear_content"
+      ],
+      "why_it_works": "Praktische Orientierung: Quelle und Ziel werden getrennt festgelegt, bevor die Einfügeaktion erfolgt. Dadurch bleibt erkennbar, welcher Inhalt übertragen werden soll. Diese Begründung beschreibt den Arbeitsablauf und keine zusätzliche Herstellerfunktion.",
+      "expected_outcome": "Kopiert die aktive Track-Seite. Diese Operation betrifft die aktive Track-Page.",
+      "controls": [
+        "[PAGE]",
+        "[RECORD]",
+        "[STOP]"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "track page copy",
+        "copy sequencer page"
+      ]
+    },
+    {
+      "id": "copy-fx",
+      "title": "FX-/Mixer-Parameter kopieren/einfügen",
+      "category": "Kopieren",
+      "item_type": "copy_workflow",
+      "claim": "Cheatsheet: FUNC + [FX / MOD] + REC / STOP",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "not-found",
+        "printed_pages": [
+          49,
+          89
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS; 17. KEY COMBINATIONS",
+        "uncertainty": "Nur Cheatsheet-Angabe; keine bestätigte Bedienfolge im referenzierten Handbuchtext. Vor Nutzung am Gerät gegen die passende Firmware-Dokumentation prüfen."
+      },
+      "cheatsheet_page": 2,
+      "action": "Das Cheatsheet nennt diese Tastenkombination für FX-/Mixer-Parameter. Die Kombination wurde in den geprüften OS-1.17-Handbuchstellen nicht bestätigt; nicht als verifizierter Ablauf verwenden.",
+      "steps": [
+        "Quellenstatus beachten: Diese Kombination stammt aus dem Cheatsheet und ist im referenzierten Manual nicht bestätigt.",
+        "Diese Karte dokumentiert die Behauptung, nicht eine verifizierte Bedienanweisung."
+      ],
+      "english_terms": [
+        "copy FX parameters",
+        "copy mixer parameters",
+        "Effektparameter kopieren",
+        "FX parameter copy",
+        "mixer copy"
+      ],
+      "task_goals": [
+        "copy_page"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "FX-/Mixer-Parameter kopieren/einfügen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Cheatsheet-Angabe: FUNC + [FX / MOD] + REC / STOP"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "FX parameter copy",
+        "mixer copy"
+      ]
+    },
+    {
+      "id": "copy-clear",
+      "title": "Kopiertes Element löschen (PLAY statt STOP)",
+      "category": "Kopieren",
+      "item_type": "copy_workflow",
+      "claim": "[PLAY] ersetzt [STOP] für die im Handbuch aufgeführten Clear-Operationen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          49
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS",
+        "uncertainty": "PLAY ist als Clear-Taste für die im Abschnitt beschriebenen Objektkontexte angegeben. Nicht als allgemeine Regel für beliebige Tastenkombinationen verstehen."
+      },
+      "cheatsheet_page": 2,
+      "action": "Das Handbuch ordnet PLAY den Clear-Schritten für Pattern, Track-/Parameterseite und Trig-Locks zu. Kontext und Modus unterscheiden sich je nach Objekt.",
+      "steps": [
+        "Wähle den zu löschenden Kontext (Pattern, Track-Page, Parameter-Page oder Trig(s)).",
+        "Nutze die im Handbuch für diesen Kontext aufgeführte PLAY-Kombination; bei Pattern: außerhalb Grid Recording [FUNC] + [PLAY].",
+        "Bei Trigs: im Grid Recording Quell-TRIG(s) halten + [PLAY], um Trig-Locks zu löschen."
+      ],
+      "english_terms": [
+        "clear operation",
+        "clear pattern",
+        "clear track page",
+        "clear parameter page",
+        "clear trig locks"
+      ],
+      "task_goals": [
+        "clear_content"
+      ],
+      "why_it_works": "Praktische Orientierung: PLAY wird auf den im Handbuch dokumentierten Clear-Pfaden als Lösch-Aktion verwendet. Die genaue Zielwirkung richtet sich nach dem gewählten Objekt; diese Erklärung ist kein Ersatz für den Manual-Kontext.",
+      "expected_outcome": "Das im gewählten Kontext dokumentierte Sequenzmaterial bzw. die Trig-Locks werden gelöscht; die Wirkung ist kontextabhängig.",
+      "controls": [
+        "[PLAY]",
+        "[FUNC] (Pattern)",
+        "[PAGE] / [PARAMETER] / [TRIG] je nach Kontext"
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "clear pattern",
+        "clear page",
+        "clear trigs",
+        "delete locks",
+        "clear operation"
+      ]
+    },
+    {
+      "id": "sidechain-kick",
+      "title": "Klassische Sidechain-Kompression",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "Im Kit/Track-Setup Kick-Spur vom Compressor-Routing ausschließen; anschließend im Compressor diese Spur als SCS-Quelle wählen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          37,
+          64,
+          65
+        ],
+        "section": "9.8.1 KIT; 12.5 COMPRESSOR",
+        "uncertainty": "Handbuch bestätigt Routing und Auswahl von SCS-Quelle, nicht die konkrete Rezeptur oder die Behauptung zum Kick-Routing im ganzen Kontext."
+      },
+      "cheatsheet_page": 2,
+      "action": "Im Kit/Track-Setup Kick-Spur vom Compressor-Routing ausschließen; anschließend im Compressor diese Spur als SCS-Quelle wählen.",
+      "steps": [
+        "Im Kit/Track-Setup Kick-Spur vom Compressor-Routing ausschließen",
+        "anschließend im Compressor diese Spur als SCS-Quelle wählen."
+      ],
+      "english_terms": [
+        "sidechain compression",
+        "compress kick sidechain",
+        "Kompressor Sidechain"
+      ],
+      "task_goals": [
+        "sound_design"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Klassische Sidechain-Kompression ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Im Kit/Track-Setup Kick-Spur vom Compressor-Routing ausschließen; anschließend im Compressor diese Spur als SCS-Quelle wählen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "sidechain compression",
+        "compress kick sidechain",
+        "Kompressor Sidechain",
+        "Klassische Sidechain-Kompression"
+      ]
+    },
+    {
+      "id": "slice-start-lock",
+      "title": "Slices durch STRT-Parameter-Locks simulieren",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "STRT auf verschiedenen Sample-Positionen per Parameter-Lock setzen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          47,
+          94,
+          97
+        ],
+        "section": "10.8.1 PARAMETER LOCKS; 11.4 SRC PAGE; A.2.1 ONESHOT",
+        "uncertainty": "Handbuch erklärt Sample-Start und Parameter-Locks; „Fake slices“ ist eine kreative Anwendung, nicht Handbuchterminologie."
+      },
+      "cheatsheet_page": 2,
+      "action": "STRT auf verschiedenen Sample-Positionen per Parameter-Lock setzen.",
+      "steps": [
+        "STRT auf verschiedenen Sample-Positionen per Parameter-Lock setzen."
+      ],
+      "english_terms": [
+        "fake sample slices",
+        "slice sample using start locks",
+        "sample slices"
+      ],
+      "task_goals": [
+        "sample_work"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Slices durch STRT-Parameter-Locks simulieren ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "STRT auf verschiedenen Sample-Positionen per Parameter-Lock setzen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "fake sample slices",
+        "slice sample using start locks",
+        "sample slices",
+        "Slices durch STRT-Parameter-Locks simulieren"
+      ]
+    },
+    {
+      "id": "sample-chains",
+      "title": "Sample-Chains in einer DAW erstellen",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "Samples gleichmäßig mit Abstand 2/4/8/16/32/64 entlang der Timeline verteilen; Abstand mindestens so lang wie das längste Sample. GRID-Machine zur Auswahl/Keyboard-Wiedergabe nutzen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          93,
+          97,
+          100,
+          101
+        ],
+        "section": "A.1 ASSIGNING MACHINES TO THE ACTIVE TRACK; A.2 SRC MACHINES; A.2.6 GRID",
+        "uncertainty": "Handbuch dokumentiert Grid-Machine/Chopping und Sample-Browsing, aber nicht Sample-Chain-Erstellung, Abstandswerte oder den Workflow im DAW."
+      },
+      "cheatsheet_page": 2,
+      "action": "Samples gleichmäßig mit Abstand 2/4/8/16/32/64 entlang der Timeline verteilen; Abstand mindestens so lang wie das längste Sample. GRID-Machine zur Auswahl/Keyboard-Wiedergabe nutzen.",
+      "steps": [
+        "Samples gleichmäßig mit Abstand 2/4/8/16/32/64 entlang der Timeline verteilen",
+        "Abstand mindestens so lang wie das längste Sample.",
+        "GRID-Machine zur Auswahl/Keyboard-Wiedergabe nutzen."
+      ],
+      "english_terms": [
+        "sample chain",
+        "load multiple samples",
+        "sample chain workflow"
+      ],
+      "task_goals": [
+        "sample_work"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Sample-Chains in einer DAW erstellen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Samples gleichmäßig mit Abstand 2/4/8/16/32/64 entlang der Timeline verteilen; Abstand mindestens so lang wie das längste Sample. GRID-Machine zur Auswahl/Keyboard-Wiedergabe nutzen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "sample chain",
+        "load multiple samples",
+        "sample chain workflow",
+        "Sample-Chains in einer DAW erstellen"
+      ]
+    },
+    {
+      "id": "digitakt-synth",
+      "title": "Digitakt als Synthesizer mit Single-Cycle-Wellenformen",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "Play Mode FWD/REV LOOP setzen und unter +Drive/factory/oscillators browsen; FUNC+YES zum Vorhören.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          90,
+          94,
+          95
+        ],
+        "section": "17. KEY COMBINATIONS; A.2 SRC MACHINES",
+        "uncertainty": "Looping und Browser-Vorschau sind belegt; der konkrete Factory-Pfad und der Synth-Workflow sind im Handbuch nicht nachgewiesen."
+      },
+      "cheatsheet_page": 2,
+      "action": "Play Mode FWD/REV LOOP setzen und unter +Drive/factory/oscillators browsen; FUNC+YES zum Vorhören.",
+      "steps": [
+        "Play Mode FWD/REV LOOP setzen und unter +Drive/factory/oscillators browsen",
+        "FUNC+YES zum Vorhören."
+      ],
+      "english_terms": [
+        "single cycle waveform",
+        "wavetable synth",
+        "Digitakt as synthesizer"
+      ],
+      "task_goals": [
+        "sound_design"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Digitakt als Synthesizer mit Single-Cycle-Wellenformen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Play Mode FWD/REV LOOP setzen und unter +Drive/factory/oscillators browsen; FUNC+YES zum Vorhören."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "single cycle waveform",
+        "wavetable synth",
+        "Digitakt as synthesizer",
+        "Digitakt als Synthesizer mit Single-Cycle-Wellenformen"
+      ]
+    },
+    {
+      "id": "granular-ish",
+      "title": "Granular-artige Klanggestaltung",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "Play Mode Loop; STRT mit LFO modulieren; LEN nicht zu lang; optional LEN mit weiterem LFO und geringer Tiefe modulieren.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          58,
+          59,
+          94,
+          96
+        ],
+        "section": "11.9 MOD PAGE 1; A.2.1 ONESHOT; A.2.3 STRETCH",
+        "uncertainty": "Modulation und Loop-Parameter sind belegt; Rezeptur/Bezeichnung ist ein Cheatsheet-Tipp, nicht eine Anleitung im Manual."
+      },
+      "cheatsheet_page": 2,
+      "action": "Play Mode Loop; STRT mit LFO modulieren; LEN nicht zu lang; optional LEN mit weiterem LFO und geringer Tiefe modulieren.",
+      "steps": [
+        "Play Mode Loop",
+        "STRT mit LFO modulieren",
+        "LEN nicht zu lang",
+        "optional LEN mit weiterem LFO und geringer Tiefe modulieren."
+      ],
+      "english_terms": [
+        "granular sound",
+        "granular-like texture",
+        "granular"
+      ],
+      "task_goals": [
+        "sound_design"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Granular-artige Klanggestaltung ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Play Mode Loop; STRT mit LFO modulieren; LEN nicht zu lang; optional LEN mit weiterem LFO und geringer Tiefe modulieren."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "granular sound",
+        "granular-like texture",
+        "granular",
+        "Granular-artige Klanggestaltung"
+      ]
+    },
+    {
+      "id": "resampling",
+      "title": "Resampling interner Quellen",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "Sampling-Quelle MSTR oder TRK 1–16 nutzen; für Compressor/Overdrive MSTR als Quelle.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          64,
+          65,
+          69
+        ],
+        "section": "13.1 SAMPLING MENU; 13.2 SAMPLING AUDIO; 12.5 COMPRESSOR",
+        "uncertainty": "Manual bestätigt Quellen für Compressor-Sidechain, aber nicht dasselbe als Sampler-Quelle/Re-Sampling-Workflow; Auswahl daher offen."
+      },
+      "cheatsheet_page": 2,
+      "action": "Sampling-Quelle MSTR oder TRK 1–16 nutzen; für Compressor/Overdrive MSTR als Quelle.",
+      "steps": [
+        "Sampling-Quelle MSTR oder TRK 1–16 nutzen",
+        "für Compressor/Overdrive MSTR als Quelle."
+      ],
+      "english_terms": [
+        "resample internal audio",
+        "sample a track",
+        "resampling"
+      ],
+      "task_goals": [
+        "sample_work"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Resampling interner Quellen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Sampling-Quelle MSTR oder TRK 1–16 nutzen; für Compressor/Overdrive MSTR als Quelle."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "resample internal audio",
+        "sample a track",
+        "resampling",
+        "Resampling interner Quellen"
+      ]
+    },
+    {
+      "id": "fm-lfo",
+      "title": "FM-artige Sounds per LFO erzeugen",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "LFO MULT hoch (z. B. 512 oder 2k) und Soundparameter modulieren; für perkussive Klänge LFO FADE einsetzen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          58,
+          60
+        ],
+        "section": "11.9 MOD PAGE 1; LFO SPEED SETTINGS",
+        "uncertainty": "LFO Speed/Mult und Fade-Parameter existieren, die spezifischen Beispielwerte/Klangresultate sind nicht im Manual verifiziert."
+      },
+      "cheatsheet_page": 2,
+      "action": "LFO MULT hoch (z. B. 512 oder 2k) und Soundparameter modulieren; für perkussive Klänge LFO FADE einsetzen.",
+      "steps": [
+        "LFO MULT hoch (z.",
+        "B.",
+        "512 oder 2k) und Soundparameter modulieren",
+        "für perkussive Klänge LFO FADE einsetzen."
+      ],
+      "english_terms": [
+        "FM sound with LFO",
+        "frequency modulation",
+        "LFO FM"
+      ],
+      "task_goals": [
+        "sound_design"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "FM-artige Sounds per LFO erzeugen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "LFO MULT hoch (z. B. 512 oder 2k) und Soundparameter modulieren; für perkussive Klänge LFO FADE einsetzen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "FM sound with LFO",
+        "frequency modulation",
+        "LFO FM",
+        "FM-artige Sounds per LFO erzeugen"
+      ]
+    },
+    {
+      "id": "percussion-comb",
+      "title": "Perkussive Klänge mit Comb-Filter",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "Comb-Filter-Machine, kurze Filter-Envelope und LFO-Modulation ausprobieren.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          53,
+          56,
+          58,
+          93
+        ],
+        "section": "A.3.4 COMB-; 11.7 AMP PAGE; 11.9 MOD PAGE 1",
+        "uncertainty": "Maschine/Filter-/LFO-Konzepte im Manual, aber kein entsprechendes Klangrezept."
+      },
+      "cheatsheet_page": 2,
+      "action": "Comb-Filter-Machine, kurze Filter-Envelope und LFO-Modulation ausprobieren.",
+      "steps": [
+        "Comb-Filter-Machine, kurze Filter-Envelope und LFO-Modulation ausprobieren."
+      ],
+      "english_terms": [
+        "comb filter percussion",
+        "percussive sound design"
+      ],
+      "task_goals": [
+        "sound_design"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Perkussive Klänge mit Comb-Filter ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Comb-Filter-Machine, kurze Filter-Envelope und LFO-Modulation ausprobieren."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "comb filter percussion",
+        "percussive sound design",
+        "Perkussive Klänge mit Comb-Filter"
+      ]
+    },
+    {
+      "id": "downpitch-bitreduce",
+      "title": "Höhenverlust nach starkem Herunterpitchen ausgleichen",
+      "category": "Sampling und Sounddesign",
+      "item_type": "tip",
+      "claim": "Bit-Reduction niedrig einsetzen, um Obertöne hinzuzufügen und den Klang aufzuhellen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          56,
+          93
+        ],
+        "section": "11.4 SRC PAGE; 11.8 FX PAGE; A.3 FLTR MACHINES",
+        "uncertainty": "Bit-Reduction und Pitch-Optionen existieren; klangliche Wirkung ist ein nicht verifizierter Praxistipp."
+      },
+      "cheatsheet_page": 2,
+      "action": "Bit-Reduction niedrig einsetzen, um Obertöne hinzuzufügen und den Klang aufzuhellen.",
+      "steps": [
+        "Bit-Reduction niedrig einsetzen, um Obertöne hinzuzufügen und den Klang aufzuhellen."
+      ],
+      "english_terms": [
+        "restore high frequencies",
+        "bit reduction",
+        "pitch down sample"
+      ],
+      "task_goals": [
+        "sound_design"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Höhenverlust nach starkem Herunterpitchen ausgleichen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Bit-Reduction niedrig einsetzen, um Obertöne hinzuzufügen und den Klang aufzuhellen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "restore high frequencies",
+        "bit reduction",
+        "pitch down sample",
+        "Höhenverlust nach starkem Herunterpitchen ausgleichen"
+      ]
+    },
+    {
+      "id": "lfo-sync-calc",
+      "title": "LFO-Geschwindigkeit in Notenlängen berechnen",
+      "category": "LFO",
+      "item_type": "tip",
+      "claim": "Cheatsheet-Formel: SPEED × MULT; falls Produkt >128 durch 128 teilen, sonst 128 durch Produkt teilen; Beispiele: 64×32=2048→16 (1/16-Note), 2×4=8→16 ganze Noten.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          60
+        ],
+        "section": "LFO SPEED SETTINGS",
+        "uncertainty": "Handbuch enthält eigene Tabelle für SPD/MULT und Sequenzerschritte; die Cheatsheet-Formel/Beispiele benutzen abweichende Begriffe/Einheiten, daher keine pauschale Gleichsetzung."
+      },
+      "cheatsheet_page": 2,
+      "action": "Cheatsheet-Formel: SPEED × MULT; falls Produkt >128 durch 128 teilen, sonst 128 durch Produkt teilen; Beispiele: 64×32=2048→16 (1/16-Note), 2×4=8→16 ganze Noten.",
+      "steps": [
+        "Cheatsheet-Formel: SPEED × MULT",
+        "falls Produkt >128 durch 128 teilen, sonst 128 durch Produkt teilen",
+        "Beispiele: 64×32=2048→16 (1/16-Note), 2×4=8→16 ganze Noten."
+      ],
+      "english_terms": [
+        "LFO note length",
+        "synchronize LFO",
+        "LFO sync calculation"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "LFO-Geschwindigkeit in Notenlängen berechnen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Cheatsheet-Formel: SPEED × MULT; falls Produkt >128 durch 128 teilen, sonst 128 durch Produkt teilen; Beispiele: 64×32=2048→16 (1/16-Note), 2×4=8→16 ganze Noten."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "LFO note length",
+        "synchronize LFO",
+        "LFO sync calculation",
+        "LFO-Geschwindigkeit in Notenlängen berechnen"
+      ]
+    },
+    {
+      "id": "cutoff-frequency-estimates",
+      "title": "Filter-Cutoff-Frequenzschätzungen",
+      "category": "LFO/Referenztabelle",
+      "item_type": "tip",
+      "claim": "Sheet listet Cutoff-Schätzwerte: 20=16 Hz, 30=33, 40=66, 50=132, 60=264, 70=528, 80=1056, 90=2112, 100=4224, 110=8448, 120=16896 Hz.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "not-found",
+        "printed_pages": [
+          55,
+          56
+        ],
+        "section": "11.5 FLTR PAGE 1; 11.6 FLTR PAGE 2",
+        "uncertainty": "Keine passende Hz-Tabelle im OS-1.17-Handbuch gefunden; Werte bleiben Cheatsheet-Angaben. Der Negativbefund bezieht sich auf die hier ausdrücklich genannten geprüften Abschnitte; er ist kein Gegenbeweis."
+      },
+      "cheatsheet_page": 2,
+      "action": "Sheet listet Cutoff-Schätzwerte: 20=16 Hz, 30=33, 40=66, 50=132, 60=264, 70=528, 80=1056, 90=2112, 100=4224, 110=8448, 120=16896 Hz.",
+      "steps": [
+        "Sheet listet Cutoff-Schätzwerte: 20=16 Hz, 30=33, 40=66, 50=132, 60=264, 70=528, 80=1056, 90=2112, 100=4224, 110=8448, 120=16896 Hz."
+      ],
+      "english_terms": [
+        "filter cutoff frequency",
+        "cutoff Hz table"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Filter-Cutoff-Frequenzschätzungen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Sheet listet Cutoff-Schätzwerte: 20=16 Hz, 30=33, 40=66, 50=132, 60=264, 70=528, 80=1056, 90=2112, 100=4224, 110=8448, 120=16896 Hz."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "filter cutoff frequency",
+        "cutoff Hz table",
+        "Filter-Cutoff-Frequenzschätzungen"
+      ]
+    },
+    {
+      "id": "control-all-exclude",
+      "title": "Spuren von Control All ausschließen",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Kit/Track-Setup FUNC+[FLTR], CONTROL ALL CONFIG wählen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          19,
+          37
+        ],
+        "section": "6.2.2 CONTROL ALL; 9.8.1 KIT",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 2,
+      "action": "Kit/Track-Setup FUNC+[FLTR], CONTROL ALL CONFIG wählen.",
+      "steps": [
+        "Kit/Track-Setup FUNC+[FLTR], CONTROL ALL CONFIG wählen."
+      ],
+      "english_terms": [
+        "exclude tracks from control all",
+        "control all configuration"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Spuren von Control All ausschließen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Kit/Track-Setup FUNC+[FLTR], CONTROL ALL CONFIG wählen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "exclude tracks from control all",
+        "control all configuration",
+        "Spuren von Control All ausschließen"
+      ]
+    },
+    {
+      "id": "machine-list-navigation",
+      "title": "Maschinenlisten navigieren",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Im Machine-Select-Menü FUNC+[SRC]; LEFT/RIGHT zwischen Listen; Pfeile für mehrseitige Parameterseiten; LEFT/RIGHT in Listen-Pop-ups für Bänke.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          19,
+          93
+        ],
+        "section": "6.3 QUICK SCROLLING; A.1 ASSIGNING MACHINES TO THE ACTIVE TRACK",
+        "uncertainty": "Machine-Menü und Seitennavigation bestätigt; die vollständige Liste an Navigationsfällen nur teilweise dokumentiert."
+      },
+      "cheatsheet_page": 2,
+      "action": "Im Machine-Select-Menü FUNC+[SRC]; LEFT/RIGHT zwischen Listen; Pfeile für mehrseitige Parameterseiten; LEFT/RIGHT in Listen-Pop-ups für Bänke.",
+      "steps": [
+        "Im Machine-Select-Menü FUNC+[SRC]",
+        "LEFT/RIGHT zwischen Listen",
+        "Pfeile für mehrseitige Parameterseiten",
+        "LEFT/RIGHT in Listen-Pop-ups für Bänke."
+      ],
+      "english_terms": [
+        "navigate machine list",
+        "browse machine lists"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Maschinenlisten navigieren ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Im Machine-Select-Menü FUNC+[SRC]; LEFT/RIGHT zwischen Listen; Pfeile für mehrseitige Parameterseiten; LEFT/RIGHT in Listen-Pop-ups für Bänke."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "navigate machine list",
+        "browse machine lists",
+        "Maschinenlisten navigieren"
+      ]
+    },
+    {
+      "id": "undo-layers",
+      "title": "Undo-/Reload-Ebenen während Sequencer läuft",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Kit mit PRESET/KIT+NO, Pattern mit FUNC+NO; Pattern mit FUNC+REC kopieren, bearbeiten, zurückpasten; außerdem Pattern-Menü > PATTERN > save to project und zurückladen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          49,
+          50,
+          52,
+          89
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS; 10.8.6 TEMPORARY SAVE AND RELOAD PATTERN COMMANDS; 10.10.1 PERFORM KIT MODE ACTIONS; 17. KEY COMBINATIONS",
+        "uncertainty": "Kit-/Pattern-Reload und temporärer Pattern-Zustand belegt; letzter Menüpfad und vollständige kopieren/bearbeiten/pasten-Rezeptur nicht exakt bestätigt."
+      },
+      "cheatsheet_page": 2,
+      "action": "Kit mit PRESET/KIT+NO, Pattern mit FUNC+NO; Pattern mit FUNC+REC kopieren, bearbeiten, zurückpasten; außerdem Pattern-Menü > PATTERN > save to project und zurückladen.",
+      "steps": [
+        "Kit mit PRESET/KIT+NO, Pattern mit FUNC+NO",
+        "Pattern mit FUNC+REC kopieren, bearbeiten, zurückpasten",
+        "außerdem Pattern-Menü > PATTERN > save to project und zurückladen."
+      ],
+      "english_terms": [
+        "undo changes",
+        "reload changes",
+        "recover previous pattern"
+      ],
+      "task_goals": [
+        "save_recover"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Undo-/Reload-Ebenen während Sequencer läuft ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Kit mit PRESET/KIT+NO, Pattern mit FUNC+NO; Pattern mit FUNC+REC kopieren, bearbeiten, zurückpasten; außerdem Pattern-Menü > PATTERN > save to project und zurückladen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "undo changes",
+        "reload changes",
+        "recover previous pattern",
+        "Undo-/Reload-Ebenen während Sequencer läuft"
+      ]
+    },
+    {
+      "id": "pattern-copy-live",
+      "title": "Anderes Pattern während Playback kopieren/einfügen",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "PTN + TRIG + REC kopiert und PTN + TRIG + STOP fügt ein, außerhalb des aktiven Patterns; danach Pattern reload.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "not-found",
+        "printed_pages": [
+          49,
+          89,
+          90
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS; 17. KEY COMBINATIONS",
+        "uncertainty": "Diese exakte Shortcut-Kombination während Playback ist im OS-1.17-Handbuch nicht belegt. Der Negativbefund bezieht sich auf die hier ausdrücklich genannten geprüften Abschnitte; er ist kein Gegenbeweis."
+      },
+      "cheatsheet_page": 2,
+      "action": "PTN + TRIG + REC kopiert und PTN + TRIG + STOP fügt ein, außerhalb des aktiven Patterns; danach Pattern reload.",
+      "steps": [
+        "PTN + TRIG + REC kopiert und PTN + TRIG + STOP fügt ein, außerhalb des aktiven Patterns",
+        "danach Pattern reload."
+      ],
+      "english_terms": [
+        "copy pattern during playback",
+        "pattern copy playback"
+      ],
+      "task_goals": [
+        "copy_pattern"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Anderes Pattern während Playback kopieren/einfügen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PTN + TRIG + REC kopiert und PTN + TRIG + STOP fügt ein, außerhalb des aktiven Patterns; danach Pattern reload."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "copy pattern during playback",
+        "pattern copy playback",
+        "Anderes Pattern während Playback kopieren/einfügen"
+      ]
+    },
+    {
+      "id": "kit-transfer-project",
+      "title": "Kit und Pattern zwischen Projekten übertragen",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Kit auf +Drive speichern, Pattern in anderes Projekt kopieren, dort Kit ins Pattern laden; Sample-Slot-Parameter-Locks können danach nicht korrekt sein.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          16,
+          34,
+          35,
+          49
+        ],
+        "section": "5. OVERVIEW OF THE DIGITAKT II DATA STRUCTURE; 9.3.6 SAVE (KIT); 9.3.7 MANAGE (KIT); 10.8.5 COPY, PASTE AND CLEAR OPERATIONS",
+        "uncertainty": "Kit-Speicherung, Pattern-Copy und Laden belegt; projektübergreifender Ablauf und Warnung zu Sample-Slot-Locks nicht ausdrücklich verifiziert."
+      },
+      "cheatsheet_page": 2,
+      "action": "Kit auf +Drive speichern, Pattern in anderes Projekt kopieren, dort Kit ins Pattern laden; Sample-Slot-Parameter-Locks können danach nicht korrekt sein.",
+      "steps": [
+        "Kit auf +Drive speichern, Pattern in anderes Projekt kopieren, dort Kit ins Pattern laden",
+        "Sample-Slot-Parameter-Locks können danach nicht korrekt sein."
+      ],
+      "english_terms": [
+        "transfer kit between projects",
+        "copy kit project"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Kit und Pattern zwischen Projekten übertragen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Kit auf +Drive speichern, Pattern in anderes Projekt kopieren, dort Kit ins Pattern laden; Sample-Slot-Parameter-Locks können danach nicht korrekt sein."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "transfer kit between projects",
+        "copy kit project",
+        "Kit und Pattern zwischen Projekten übertragen"
+      ]
+    },
+    {
+      "id": "scale-pages",
+      "title": "Sequenzseiten bei aktivem Scale Mode",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "PAGE fügt Seiten zur Sequenzlänge hinzu; TRIG setzt Länge innerhalb aktiver Seite.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          26,
+          46
+        ],
+        "section": "8.5.2 KEYBOARD SETUP MENU; 10.7 PAGE SETUP MENU",
+        "uncertainty": "Page length controls exist, aber diese konkrete Scale-Mode-Interaktion ist nicht in den zitierten Abschnitten belegt."
+      },
+      "cheatsheet_page": 2,
+      "action": "PAGE fügt Seiten zur Sequenzlänge hinzu; TRIG setzt Länge innerhalb aktiver Seite.",
+      "steps": [
+        "PAGE fügt Seiten zur Sequenzlänge hinzu",
+        "TRIG setzt Länge innerhalb aktiver Seite."
+      ],
+      "english_terms": [
+        "scale mode sequence length",
+        "extend sequence pages"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Sequenzseiten bei aktivem Scale Mode ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PAGE fügt Seiten zur Sequenzlänge hinzu; TRIG setzt Länge innerhalb aktiver Seite."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "scale mode sequence length",
+        "extend sequence pages",
+        "Sequenzseiten bei aktivem Scale Mode"
+      ]
+    },
+    {
+      "id": "quick-sample-assign",
+      "title": "Sample-Slot schnell belegen/ersetzen",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "SRC-Seite: mit SAMP leeren Sample-Slot wählen, YES zum schnellen Suchen/Zuordnen von +Drive; FUNC+YES ersetzt Sample in Slot.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          36,
+          70,
+          90
+        ],
+        "section": "9.7.1 ASSIGNING A SAMPLE USING THE QUICK ASSIGN METHOD; 13.4 SAMPLE PLAYBACK; 17. KEY COMBINATIONS",
+        "uncertainty": "Sample zuweisen und FUNC+YES zum Vorschauen sind dokumentiert; die konkrete leere-Slot/YES-Sequenz samt „replace“-Bedeutung ist nicht vollständig im Manual nachgewiesen."
+      },
+      "cheatsheet_page": 2,
+      "action": "SRC-Seite: mit SAMP leeren Sample-Slot wählen, YES zum schnellen Suchen/Zuordnen von +Drive; FUNC+YES ersetzt Sample in Slot.",
+      "steps": [
+        "SRC-Seite: mit SAMP leeren Sample-Slot wählen, YES zum schnellen Suchen/Zuordnen von +Drive",
+        "FUNC+YES ersetzt Sample in Slot."
+      ],
+      "english_terms": [
+        "assign sample quickly",
+        "replace sample slot"
+      ],
+      "task_goals": [
+        "choose_sound",
+        "sample_work"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Sample-Slot schnell belegen/ersetzen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "SRC-Seite: mit SAMP leeren Sample-Slot wählen, YES zum schnellen Suchen/Zuordnen von +Drive; FUNC+YES ersetzt Sample in Slot."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "assign sample quickly",
+        "replace sample slot",
+        "Sample-Slot schnell belegen/ersetzen"
+      ]
+    },
+    {
+      "id": "copy-track-preset-sequence",
+      "title": "Preset und Sequenz auf andere Spur kopieren",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Preset und Track-Sequenz getrennt kopieren/einfügen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          49
+        ],
+        "section": "10.8.5 COPY, PASTE AND CLEAR OPERATIONS",
+        "uncertainty": "Handbuch belegt Track-Copy/Paste allgemein, aber keinen separaten Preset-Copy-Workflow."
+      },
+      "cheatsheet_page": 2,
+      "action": "Preset und Track-Sequenz getrennt kopieren/einfügen.",
+      "steps": [
+        "Preset und Track-Sequenz getrennt kopieren/einfügen."
+      ],
+      "english_terms": [
+        "copy track sound and sequence",
+        "copy preset and track sequence"
+      ],
+      "task_goals": [
+        "copy_track"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Preset und Sequenz auf andere Spur kopieren ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Preset und Track-Sequenz getrennt kopieren/einfügen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "copy track sound and sequence",
+        "copy preset and track sequence",
+        "Preset und Sequenz auf andere Spur kopieren"
+      ]
+    },
+    {
+      "id": "save-kit-drive",
+      "title": "Pattern-Kit mit allen 16 Presets auf +Drive sichern",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Im PRESETS-Menü aktuelles Pattern-Kit (alle 16 Presets) auf +Drive speichern und in anderen Pattern/Projekt laden.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          33,
+          34,
+          35
+        ],
+        "section": "9.3 PRESET/KIT MENU; 9.3.6 SAVE (KIT)",
+        "uncertainty": "Kit speichern/laden ist bestätigt; Formulierung über alle 16 Presets und gesamtes Pattern-Kit als Preset-Menü-Handlung ist nicht vollständig direkt bestätigt."
+      },
+      "cheatsheet_page": 2,
+      "action": "Im PRESETS-Menü aktuelles Pattern-Kit (alle 16 Presets) auf +Drive speichern und in anderen Pattern/Projekt laden.",
+      "steps": [
+        "Im PRESETS-Menü aktuelles Pattern-Kit (alle 16 Presets) auf +Drive speichern und in anderen Pattern/Projekt laden."
+      ],
+      "english_terms": [
+        "save kit to drive",
+        "save pattern kit"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Pattern-Kit mit allen 16 Presets auf +Drive sichern ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Im PRESETS-Menü aktuelles Pattern-Kit (alle 16 Presets) auf +Drive speichern und in anderen Pattern/Projekt laden."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "save kit to drive",
+        "save pattern kit",
+        "Pattern-Kit mit allen 16 Presets auf +Drive sichern"
+      ]
+    },
+    {
+      "id": "load-kit-pool",
+      "title": "Gesamtes Kit in Preset-Pool laden",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "PRESETS > LOAD (KIT), Kit wählen, RIGHT, „add to pool“ > YES.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          33,
+          34
+        ],
+        "section": "9.3.4 POOL; 9.3.5 LOAD (KIT)",
+        "uncertainty": "Kit laden und Pool existieren; exakte Menüfolge als add-to-pool ist in geprüften Textstellen nicht vollständig bestätigt."
+      },
+      "cheatsheet_page": 2,
+      "action": "PRESETS > LOAD (KIT), Kit wählen, RIGHT, „add to pool“ > YES.",
+      "steps": [
+        "PRESETS > LOAD (KIT), Kit wählen, RIGHT, „add to pool“ > YES."
+      ],
+      "english_terms": [
+        "load kit to pool",
+        "add kit to preset pool"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Gesamtes Kit in Preset-Pool laden ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PRESETS > LOAD (KIT), Kit wählen, RIGHT, „add to pool“ > YES."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "load kit to pool",
+        "add kit to preset pool",
+        "Gesamtes Kit in Preset-Pool laden"
+      ]
+    },
+    {
+      "id": "pattern-mutes-persist",
+      "title": "Pattern-Mutes werden mit Pattern gespeichert",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Pattern-Mutes (violett) sind mit dem Pattern gespeichert.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          27
+        ],
+        "section": "8.5.3 MUTE MODE",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 2,
+      "action": "Pattern-Mutes (violett) sind mit dem Pattern gespeichert.",
+      "steps": [
+        "Pattern-Mutes (violett) sind mit dem Pattern gespeichert."
+      ],
+      "english_terms": [
+        "save pattern mutes",
+        "pattern mute memory"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Pattern-Mutes werden mit Pattern gespeichert ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Pattern-Mutes (violett) sind mit dem Pattern gespeichert."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "save pattern mutes",
+        "pattern mute memory",
+        "Pattern-Mutes werden mit Pattern gespeichert"
+      ]
+    },
+    {
+      "id": "convert-lock-note",
+      "title": "Lock-Trigs und Note-Trigs umwandeln",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "Lock-Trig durch Drücken in Note-Trig umwandeln; Note-Trig zu Lock-Trig via FUNC + Drücken; P-Locks bleiben in beiden Fällen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          42,
+          47
+        ],
+        "section": "10.2.1 TRIG TYPES; 10.8.1 PARAMETER LOCKS",
+        "uncertainty": "Lock- und Note-Trig-Bedienung dokumentiert, aber die explizite Umwandlung in beide Richtungen und Lock-Erhalt nicht direkt bestätigt."
+      },
+      "cheatsheet_page": 2,
+      "action": "Lock-Trig durch Drücken in Note-Trig umwandeln; Note-Trig zu Lock-Trig via FUNC + Drücken; P-Locks bleiben in beiden Fällen.",
+      "steps": [
+        "Lock-Trig durch Drücken in Note-Trig umwandeln",
+        "Note-Trig zu Lock-Trig via FUNC + Drücken",
+        "P-Locks bleiben in beiden Fällen."
+      ],
+      "english_terms": [
+        "convert lock trig to note trig",
+        "change trig type"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Lock-Trigs und Note-Trigs umwandeln ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "Lock-Trig durch Drücken in Note-Trig umwandeln; Note-Trig zu Lock-Trig via FUNC + Drücken; P-Locks bleiben in beiden Fällen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "convert lock trig to note trig",
+        "change trig type",
+        "Lock-Trigs und Note-Trigs umwandeln"
+      ]
+    },
+    {
+      "id": "auto-lock-slices",
+      "title": "Slice-Locks automatisch setzen",
+      "category": "Tipps & Tricks",
+      "item_type": "tip",
+      "claim": "GRID-Machine wählen, Sequencer-Trigs setzen, SRC > YES und lineare oder zufällige Locks wählen.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "not-found",
+        "printed_pages": [
+          100,
+          101
+        ],
+        "section": "A.2.6 GRID; 10.8.1 PARAMETER LOCKS",
+        "uncertainty": "Diese exakte Menüfolge/Optionen wurden im OS-1.17-Handbuch nicht gefunden. Der Negativbefund bezieht sich auf die hier ausdrücklich genannten geprüften Abschnitte; er ist kein Gegenbeweis."
+      },
+      "cheatsheet_page": 2,
+      "action": "GRID-Machine wählen, Sequencer-Trigs setzen, SRC > YES und lineare oder zufällige Locks wählen.",
+      "steps": [
+        "GRID-Machine wählen, Sequencer-Trigs setzen, SRC > YES und lineare oder zufällige Locks wählen."
+      ],
+      "english_terms": [
+        "automatic slice locks",
+        "grid slice locks"
+      ],
+      "task_goals": [],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Slice-Locks automatisch setzen ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "GRID-Machine wählen, Sequencer-Trigs setzen, SRC > YES und lineare oder zufällige Locks wählen."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "automatic slice locks",
+        "grid slice locks",
+        "Slice-Locks automatisch setzen"
+      ]
+    },
+    {
+      "id": "legend-plocks",
+      "title": "Legende: Parameter-Locks",
+      "category": "Legende",
+      "item_type": "legend",
+      "claim": "PLOCKS = Parameter-Locks; PARAMETER bezieht sich auf [TRIG], [SRC], [FLTR], [AMP], [FX], [LFO].",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "verified",
+        "printed_pages": [
+          47,
+          53,
+          55,
+          57,
+          58
+        ],
+        "section": "10.8.1 PARAMETER LOCKS; 11. TRACK PARAMETERS",
+        "uncertainty": ""
+      },
+      "cheatsheet_page": 2,
+      "action": "PLOCKS = Parameter-Locks; PARAMETER bezieht sich auf [TRIG], [SRC], [FLTR], [AMP], [FX], [LFO].",
+      "steps": [
+        "PLOCKS = Parameter-Locks",
+        "PARAMETER bezieht sich auf [TRIG], [SRC], [FLTR], [AMP], [FX], [LFO]."
+      ],
+      "english_terms": [
+        "what is a parameter lock",
+        "PLOCK definition",
+        "P-lock meaning"
+      ],
+      "task_goals": [
+        "parameter_locks",
+        "glossary"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Legende: Parameter-Locks ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "PLOCKS = Parameter-Locks; PARAMETER bezieht sich auf [TRIG], [SRC], [FLTR], [AMP], [FX], [LFO]."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "what is a parameter lock",
+        "PLOCK definition",
+        "P-lock meaning",
+        "Legende: Parameter-Locks"
+      ]
+    },
+    {
+      "id": "legend-trigs",
+      "title": "Legende: Trigs und Encoder",
+      "category": "Legende",
+      "item_type": "legend",
+      "claim": "TRIG = Tasten 1–16; Note Trig (rot) triggert Sound; Lock Trig (gelb) triggert nur P-Locks; PARAMS = Encoder; A–H referenziert Encoder.",
+      "cheatsheet_version": "1.15p",
+      "manual_cross_reference": {
+        "manual_version": "OS 1.17",
+        "status": "partial",
+        "printed_pages": [
+          25,
+          42,
+          47
+        ],
+        "section": "8.1 TRIG KEYS; 10.2.2 GRID RECORDING MODE; 10.8.1 PARAMETER LOCKS",
+        "uncertainty": "Note-/Lock-Trig-Funktion bestätigt, aber Farben/Encoderbuchstaben sind nicht systematisch im Manualtext verifiziert."
+      },
+      "cheatsheet_page": 2,
+      "action": "TRIG = Tasten 1–16; Note Trig (rot) triggert Sound; Lock Trig (gelb) triggert nur P-Locks; PARAMS = Encoder; A–H referenziert Encoder.",
+      "steps": [
+        "TRIG = Tasten 1–16",
+        "Note Trig (rot) triggert Sound",
+        "Lock Trig (gelb) triggert nur P-Locks",
+        "PARAMS = Encoder",
+        "A–H referenziert Encoder."
+      ],
+      "english_terms": [
+        "what is a trig",
+        "note trig lock trig",
+        "sequencer terminology"
+      ],
+      "task_goals": [
+        "glossary"
+      ],
+      "why_it_works": "Praktische Orientierung: Die Schritte verkleinern die Aufgabe auf den im Eintrag beschriebenen Bedienkontext. Das ist eine Erklärung zur Nutzung, keine zusätzliche Herstellerzusage.",
+      "expected_outcome": "Legende: Trigs und Encoder ist ausgeführt, sofern die auf dem Gerät angezeigte Rückmeldung den Schritt bestätigt.",
+      "controls": [
+        "TRIG = Tasten 1–16; Note Trig (rot) triggert Sound; Lock Trig (gelb) triggert nur P-Locks; PARAMS = Encoder; A–H referenziert Encoder."
+      ],
+      "guidance_scope": "Praktische Orientierung; Hardwareaussagen und Bedienelemente sind separat nach Quellenstatus gekennzeichnet.",
+      "aliases": [
+        "what is a trig",
+        "note trig lock trig",
+        "sequencer terminology",
+        "Legende: Trigs und Encoder"
+      ]
+    }
+  ],
+  "task_goals": [
+    {
+      "id": "copy_pattern",
+      "title": "Pattern kopieren oder duplizieren",
+      "aliases": [
+        "copy pattern",
+        "duplicate pattern",
+        "Pattern duplizieren"
+      ],
+      "item_ids": [
+        "copy-pattern",
+        "copy-general",
+        "copy-clear",
+        "pattern-copy-live"
+      ]
+    },
+    {
+      "id": "copy_track",
+      "title": "Spur, Sound oder Sequenz kopieren",
+      "aliases": [
+        "copy track",
+        "copy sound",
+        "copy preset",
+        "Spur kopieren"
+      ],
+      "item_ids": [
+        "copy-preset",
+        "copy-track-preset-sequence",
+        "copy-trigs"
+      ]
+    },
+    {
+      "id": "copy_page",
+      "title": "Seite oder Parameter kopieren",
+      "aliases": [
+        "copy page",
+        "copy parameter page",
+        "Seite duplizieren"
+      ],
+      "item_ids": [
+        "copy-page",
+        "copy-param",
+        "copy-fx"
+      ]
+    },
+    {
+      "id": "clear_content",
+      "title": "Pattern, Seite oder Trigs löschen",
+      "aliases": [
+        "clear pattern",
+        "clear page",
+        "delete steps",
+        "Inhalt löschen"
+      ],
+      "item_ids": [
+        "copy-clear",
+        "copy-pattern",
+        "copy-page",
+        "copy-trigs"
+      ]
+    },
+    {
+      "id": "record_steps",
+      "title": "Noten und Schritte aufnehmen",
+      "aliases": [
+        "record steps",
+        "step recording",
+        "sequencer recording",
+        "Schritte aufnehmen"
+      ],
+      "item_ids": [
+        "mode-grid",
+        "mode-live",
+        "mode-step",
+        "step-rest",
+        "step-active"
+      ]
+    },
+    {
+      "id": "edit_timing",
+      "title": "Timing, Microtiming oder Quantisierung ändern",
+      "aliases": [
+        "timing",
+        "microtiming",
+        "quantize",
+        "Timing korrigieren"
+      ],
+      "item_ids": [
+        "grid-microtime",
+        "quantize",
+        "tempo-nudge"
+      ]
+    },
+    {
+      "id": "parameter_locks",
+      "title": "Parameter-Locks setzen oder bearbeiten",
+      "aliases": [
+        "parameter locks",
+        "p-locks",
+        "automation",
+        "Parameter automatisieren"
+      ],
+      "item_ids": [
+        "grid-plock",
+        "grid-lock-trig",
+        "live-erase-lock",
+        "copy-trigs",
+        "legend-plocks"
+      ]
+    },
+    {
+      "id": "save_recover",
+      "title": "Projekt speichern oder Änderungen zurücknehmen",
+      "aliases": [
+        "save project",
+        "undo",
+        "reload",
+        "recover changes",
+        "Speichern rückgängig"
+      ],
+      "item_ids": [
+        "save-project",
+        "temp-save",
+        "reload-pattern",
+        "reload-preset",
+        "reload-param-page",
+        "revert-kit",
+        "undo-layers"
+      ]
+    },
+    {
+      "id": "choose_sound",
+      "title": "Sound, Preset oder Machine auswählen",
+      "aliases": [
+        "select sound",
+        "choose preset",
+        "machine",
+        "Klang auswählen"
+      ],
+      "item_ids": [
+        "machine-select",
+        "reload-preset",
+        "save-trig-preset",
+        "quick-sample-assign",
+        "browser-preview"
+      ]
+    },
+    {
+      "id": "sample_work",
+      "title": "Samples zuweisen, anhören oder gestalten",
+      "aliases": [
+        "assign sample",
+        "preview sample",
+        "sample design",
+        "Sample bearbeiten"
+      ],
+      "item_ids": [
+        "quick-sample-assign",
+        "browser-preview",
+        "sample-chains",
+        "slice-start-lock",
+        "resampling"
+      ]
+    },
+    {
+      "id": "song_and_patterns",
+      "title": "Songs und Pattern-Abfolge verwalten",
+      "aliases": [
+        "song mode",
+        "pattern chain",
+        "songs",
+        "Song erstellen"
+      ],
+      "item_ids": [
+        "mode-song",
+        "mode-song-exit",
+        "song-edit",
+        "pattern-chain",
+        "banks"
+      ]
+    },
+    {
+      "id": "mute_and_fill",
+      "title": "Spuren stummschalten oder Fill verwenden",
+      "aliases": [
+        "mute track",
+        "quick mute",
+        "fill mode",
+        "Stummschalten"
+      ],
+      "item_ids": [
+        "mode-mute",
+        "mode-quick-mute",
+        "mode-mute-type",
+        "prepare-mutes",
+        "fill-hold",
+        "fill-one"
+      ]
+    },
+    {
+      "id": "sound_design",
+      "title": "Klang formen, Effekte oder Modulation einsetzen",
+      "aliases": [
+        "sound design",
+        "effects",
+        "LFO",
+        "filter",
+        "Klanggestaltung"
+      ],
+      "item_ids": [
+        "sidechain-kick",
+        "digitakt-synth",
+        "granular-ish",
+        "fm-lfo",
+        "percussion-comb",
+        "downpitch-bitreduce",
+        "randomize"
+      ]
+    },
+    {
+      "id": "keyboard_play",
+      "title": "Keyboard-Modus und Tonhöhe nutzen",
+      "aliases": [
+        "keyboard mode",
+        "play notes",
+        "octave",
+        "Tastatur"
+      ],
+      "item_ids": [
+        "mode-keyboard",
+        "keyboard-setup",
+        "keyboard-octave"
+      ]
+    },
+    {
+      "id": "tempo",
+      "title": "Tempo einstellen",
+      "aliases": [
+        "tempo",
+        "tap tempo",
+        "BPM"
+      ],
+      "item_ids": [
+        "tempo-nudge",
+        "tap-tempo"
+      ]
+    },
+    {
+      "id": "glossary",
+      "title": "Begriffe und Bedienkonzepte nachschlagen",
+      "aliases": [
+        "glossary",
+        "terminology",
+        "what is",
+        "Begriff erklären"
+      ],
+      "item_ids": [
+        "legend-plocks",
+        "legend-trigs"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "trig",
+      "term": "Trig",
+      "definition": "Sequencer-Taste/Schritt 1–16; kann je nach Kontext Note- oder Lock-Trig sein.",
+      "related_item_ids": [
+        "legend-trigs",
+        "copy-trigs",
+        "grid-plock"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "note_trig",
+      "term": "Note Trig",
+      "definition": "Trig-Typ, der eine Note bzw. den Sound auslöst.",
+      "related_item_ids": [
+        "legend-trigs",
+        "grid-lock-trig"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "lock_trig",
+      "term": "Lock Trig",
+      "definition": "Trig-Typ, der Parameter-Locks auslöst, ohne selbst einen Sound zu triggern.",
+      "related_item_ids": [
+        "legend-trigs",
+        "grid-lock-trig"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "parameter_lock",
+      "term": "Parameter Lock",
+      "definition": "Individueller Parameterwert, der an einen Sequencer-Trig gebunden ist.",
+      "related_item_ids": [
+        "legend-plocks",
+        "grid-plock",
+        "copy-trigs"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "grid_recording",
+      "term": "Grid Recording",
+      "definition": "Sequencer-Aufnahmemodus für die Grid-/Step-Bearbeitung.",
+      "related_item_ids": [
+        "mode-grid",
+        "copy-trigs",
+        "copy-clear"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "live_recording",
+      "term": "Live Recording",
+      "definition": "Aufnahmemodus, der im Manual separat vom Grid Recording beschrieben ist.",
+      "related_item_ids": [
+        "mode-live",
+        "mode-live-toggle",
+        "live-exit"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "step_recording",
+      "term": "Step Recording",
+      "definition": "Schrittweise Eingabe/Erfassung im Step-Recording-Kontext.",
+      "related_item_ids": [
+        "mode-step",
+        "step-rest",
+        "step-active"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "track_page",
+      "term": "Track Page",
+      "definition": "Eine Sequenzseite der aktiven Track-Page-Struktur; Handbuch-Copy betrifft die aktive Track-Page.",
+      "related_item_ids": [
+        "copy-page",
+        "grid-page-select"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "parameter_page",
+      "term": "Parameter Page",
+      "definition": "Eine Seite von Track-Parametern, z. B. eine [PARAMETER]-Seite.",
+      "related_item_ids": [
+        "copy-param",
+        "reload-param-page",
+        "randomize"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "pattern",
+      "term": "Pattern",
+      "definition": "Sequenz-/Projektbaustein mit Tracks und Sequenzdaten; Pattern-Kopie kann zwischen Slots erfolgen.",
+      "related_item_ids": [
+        "copy-pattern",
+        "pattern-chain",
+        "reload-pattern"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "bank",
+      "term": "Bank",
+      "definition": "Gruppe von Pattern-Slots.",
+      "related_item_ids": [
+        "banks",
+        "copy-pattern"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "preset",
+      "term": "Preset",
+      "definition": "Track-Sound mit zugehörigen Parametern; Manual benennt Kopieren auf eine andere Track-Spur.",
+      "related_item_ids": [
+        "copy-preset",
+        "reload-preset",
+        "save-trig-preset"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "kit",
+      "term": "Kit",
+      "definition": "Im Manual verwendete Sammlung von Track-Presets/Projekt-Sounddaten.",
+      "related_item_ids": [
+        "save-kit",
+        "revert-kit",
+        "save-kit-drive"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "microtiming",
+      "term": "Microtiming",
+      "definition": "Zeitliche Verschiebung eines Trigs relativ zum Raster.",
+      "related_item_ids": [
+        "grid-microtime"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "quantize",
+      "term": "Quantize",
+      "definition": "Ausrichtung aufgezeichneter Ereignisse am Zeitraster; konkrete Menüs/Funktionen siehe Manual.",
+      "related_item_ids": [
+        "quantize",
+        "mode-live-toggle"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "machine",
+      "term": "Machine",
+      "definition": "Ausgewählte Quelle-/Filter-Maschinenkonfiguration eines Tracks; Begriff hier als Manual-Vokabular.",
+      "related_item_ids": [
+        "machine-select",
+        "percussion-comb"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "LFO",
+      "term": "LFO",
+      "definition": "Low Frequency Oscillator; Modulationsquelle, Begriff der Herstellerdokumentation.",
+      "related_item_ids": [
+        "fm-lfo",
+        "granular-ish",
+        "lfo-sync-calc"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "FX send",
+      "term": "Fx Send",
+      "definition": "Send-Anteil eines Tracks an Effekte.",
+      "related_item_ids": [
+        "send-fx",
+        "sidechain-kick"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "Control All",
+      "term": "Control All",
+      "definition": "Im Manual benannte Funktion zur gemeinsamen Parameterbearbeitung über Tracks.",
+      "related_item_ids": [
+        "control-all",
+        "control-all-exclude"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "Fill",
+      "term": "Fill",
+      "definition": "FILL-Modus/-Aktion im Manual; Details zur Bedienung in der referenzierten Workflow-Karte.",
+      "related_item_ids": [
+        "fill-hold",
+        "fill-one"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "song mode",
+      "term": "Song Mode",
+      "definition": "Bedienkontext zum Arbeiten mit Songs und Song-Zeilen.",
+      "related_item_ids": [
+        "mode-song",
+        "song-edit",
+        "pattern-chain"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "sample slot",
+      "term": "Sample Slot",
+      "definition": "Slot zur Sample-Zuweisung im Track/SRC-Kontext.",
+      "related_item_ids": [
+        "quick-sample-assign",
+        "sample-chains"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    },
+    {
+      "id": "cross-bank copy",
+      "term": "Cross-Bank Copy",
+      "definition": "Pattern-Kopie auf einen Slot in einer anderen Bank; im Manual für FUNC+REC/STOP-Patternkopie beschrieben.",
+      "related_item_ids": [
+        "copy-pattern",
+        "banks"
+      ],
+      "source": "Practical terminology based on OS 1.17 manual terminology; see linked items for source references."
+    }
+  ]
+}
